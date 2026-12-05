@@ -7,7 +7,7 @@
 <meta name="description" content="Gajmukh Trading, Patna: authorised distributors of J. K. Paper and The Sirpur Paper Mills. Build your paper order, check stock and ask for a quotation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Mukta:wght@400;500;600;700&family=Rozha+One&display=swap">
 <style>
 /* VOICE   honest Marwari paper house: calm, exact, warm; Hindi and English side by side
    IDEA    the mill's swatch book: a fan deck of real paper grades you can open, feel and order from
@@ -65,6 +65,10 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
 <symbol id="i-speak" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
 <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="lotus" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 8 Q27 18 20 30 Q13 18 20 8Z"/><path d="M20 30 Q8 28 5 16 Q15 17 20 30Z"/><path d="M20 30 Q32 28 35 16 Q25 17 20 30Z"/><path d="M6 32 H34"/></symbol>
+<symbol id="rose" viewBox="-20 -20 40 40"><g fill="currentColor"><ellipse rx="3.4" ry="8" cy="-10"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(45)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(90)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(135)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(180)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(225)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(270)"/><ellipse rx="3.4" ry="8" cy="-10" transform="rotate(315)"/></g><circle r="4.6" fill="currentColor"/><circle r="2" fill="#FBFAF6"/></symbol>
+<symbol id="chhatri" viewBox="0 0 60 84"><path d="M30 0 V8" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="9" r="3" fill="currentColor"/><path d="M8 38 Q8 14 30 12 Q52 14 52 38 Z" fill="currentColor"/><rect x="4" y="38" width="52" height="5" fill="currentColor"/><rect x="8" y="43" width="5" height="25" fill="currentColor"/><rect x="27.5" y="43" width="5" height="25" fill="currentColor"/><rect x="47" y="43" width="5" height="25" fill="currentColor"/><path d="M13 50 Q20 43 27.5 50 M32.5 50 Q40 43 47 50" stroke="currentColor" stroke-width="2" fill="none"/><rect x="0" y="68" width="60" height="16" fill="currentColor"/></symbol>
+<symbol id="finial" viewBox="0 0 22 28"><path d="M11 0 V5 M4 16 Q4 8 11 5 Q18 8 18 16 Z M2 18 H20 M6 18 V26 M16 18 V26 M4 26 H18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="11" cy="1.8" r="1.8" fill="currentColor"/></symbol>
 </defs></svg>
 
 <style>
@@ -104,8 +108,10 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <a href="#contact" data-hi="संपर्क">Contact</a>
     </nav>
     <div class="tools">
+      <div class="tsize" role="group" aria-label="Text size"><button type="button" data-size="1" aria-pressed="true" aria-label="Normal text">A</button><button type="button" data-size="1.12" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" data-size="1.24" aria-pressed="false" aria-label="Largest text">A++</button></div>
       <div class="lang" role="group" aria-label="Language / भाषा"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिं</button></div>
-      <button class="bagbtn" type="button" id="bagOpen" aria-label="Open your order basket" data-hi-al="अपनी ऑर्डर टोकरी खोलें"><svg aria-hidden="true"><use href="#i-bag"/></svg><b id="bagCount"></b></button>
+      <a class="hcall" href="tel:+917632998158" aria-label="Call the Patna office"><svg aria-hidden="true"><use href="#i-call"/></svg><span>+91 76329 98158</span></a>
+      <button class="bagbtn" type="button" id="bagOpen" hidden aria-label="Open your order basket" data-hi-al="अपनी ऑर्डर टोकरी खोलें"><svg aria-hidden="true"><use href="#i-bag"/></svg><b id="bagCount"></b></button>
     </div>
   </div>
 </header>
@@ -148,7 +154,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <h1 data-hi="सही कागज़, पूरी गिनती, उचित भाव।">The right sheet, the true count, a fair rate.</h1>
       <p class="sub" data-hi="J. K. Paper और The Sirpur Paper Mills के अधिकृत वितरक। बिहार, झारखंड और उत्तर प्रदेश के प्रिंटर, प्रकाशक, स्कूल और व्यापारियों के लिए।">Authorised distributors of J. K. Paper and The Sirpur Paper Mills, supplying printers, publishers, schools and businesses across Bihar, Jharkhand and Uttar Pradesh.</p>
       <div class="cta">
-        <a class="btn act" href="#counter"><svg aria-hidden="true"><use href="#i-bag"/></svg><span data-hi="अपना ऑर्डर बनाएँ">Build your order</span></a>
+        <a class="btn act" href="#counter"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-hi="अपना पेपर चुनें">Choose your paper</span></a>
         <button class="btn line-w" type="button" data-ask><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-hi="गजमुख से पूछें">Ask Gajmukh</span></button>
       </div>
     </div>
@@ -158,6 +164,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <span class="fanhint" data-hi="नमूना पुस्तिका की किसी भी पट्टी पर टैप करें।">Tap any strip of the swatch book to open that paper.</span>
     </div>
   </div>
+<svg class="skyline" viewBox="0 0 1200 92" preserveAspectRatio="none" aria-hidden="true"><rect x="0" y="76" width="1200" height="16" fill="currentColor"/><path d="M0 76 V66 H14 V60 H22 V66 H40 V60 H48 V66 H66 V60 H74 V66 H92 V76 Z M1108 76 V66 H1126 V60 H1134 V66 H1152 V60 H1160 V66 H1178 V60 H1186 V66 H1200 V76 Z" fill="currentColor"/><use href="#chhatri" x="96" y="38" width="40" height="56"/><use href="#chhatri" x="170" y="24" width="50" height="70"/><path d="M136 76 V68 H170 V76 Z M220 76 V68 H300 V76 Z M344 76 V68 H470 V76 Z M730 76 V68 H856 V76 Z M900 76 V68 H980 V76 Z M1030 76 V68 H1064 V76 Z" fill="currentColor"/><use href="#chhatri" x="300" y="30" width="44" height="62"/><use href="#chhatri" x="470" y="6" width="62" height="86"/><use href="#chhatri" x="560" y="-8" width="80" height="100"/><use href="#chhatri" x="668" y="6" width="62" height="86"/><path d="M532 76 V64 H560 V76 Z M640 76 V64 H668 V76 Z" fill="currentColor"/><use href="#chhatri" x="856" y="30" width="44" height="62"/><use href="#chhatri" x="980" y="24" width="50" height="70"/><use href="#chhatri" x="1064" y="38" width="40" height="56"/></svg>
 </section>
 <div class="facts">
   <ul class="w">
@@ -168,6 +175,25 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
   </ul>
 </div>
 <div class="ticker" aria-hidden="true"><div class="track"><span><svg aria-hidden="true"><use href="#gm"/></svg>J. K. Paper Ltd. <i lang="hi">अधिकृत वितरक</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>The Sirpur Paper Mills <i lang="hi">अधिकृत वितरक</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Maplitho <i lang="hi">मैपलिथो</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Copier <i lang="hi">कॉपियर</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Art Paper <i lang="hi">आर्ट पेपर</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Art Card <i lang="hi">आर्ट कार्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Duplex Board <i lang="hi">डुप्लेक्स बोर्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Kraft <i lang="hi">क्राफ़्ट</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Bond <i lang="hi">बॉन्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>True count, true weight <i lang="hi">पूरी गिनती, सही वज़न</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>No credit, fair rates <i lang="hi">उधार नहीं, उचित भाव</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Patna · Gorakhpur · Ranchi <i lang="hi">पटना · गोरखपुर · राँची</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>J. K. Paper Ltd. <i lang="hi">अधिकृत वितरक</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>The Sirpur Paper Mills <i lang="hi">अधिकृत वितरक</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Maplitho <i lang="hi">मैपलिथो</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Copier <i lang="hi">कॉपियर</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Art Paper <i lang="hi">आर्ट पेपर</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Art Card <i lang="hi">आर्ट कार्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Duplex Board <i lang="hi">डुप्लेक्स बोर्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Kraft <i lang="hi">क्राफ़्ट</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Bond <i lang="hi">बॉन्ड</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>True count, true weight <i lang="hi">पूरी गिनती, सही वज़न</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>No credit, fair rates <i lang="hi">उधार नहीं, उचित भाव</i></span><span><svg aria-hidden="true"><use href="#gm"/></svg>Patna · Gorakhpur · Ranchi <i lang="hi">पटना · गोरखपुर · राँची</i></span></div></div>
+<style>
+.quick{background:var(--paper);border-bottom:1px solid var(--rule)}
+.quick ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.quick a,.quick button{display:grid;justify-items:center;gap:4px;padding:18px 6px 16px;text-align:center;text-decoration:none;color:var(--neel-ink);border:0;border-left:1px solid var(--rule);background:none;cursor:pointer;width:100%;font:inherit;transition:background .2s}
+.quick li:last-child a{border-right:1px solid var(--rule)}
+.quick a:hover,.quick button:hover{background:var(--kraft-l)}
+.quick svg{width:28px;height:28px;color:#C9A45C}
+.quick b{font:600 14px/1.1 "Cinzel",var(--disp);letter-spacing:.08em}
+.quick span{font:400 15px/1.1 var(--disp);color:var(--brass-ink)}
+@media (max-width:700px){.quick ul{grid-template-columns:repeat(3,minmax(0,1fr))}.quick a,.quick button{border-bottom:1px solid var(--rule);padding-block:14px 12px}}
+</style>
+<nav class="quick" aria-label="Quick links"><ul class="w">
+<li><a href="#counter"><svg aria-hidden="true"><use href="#lotus"/></svg><b>PAPERS</b><span lang="hi">कागज़</span></a></li>
+<li><a href="#stock"><svg aria-hidden="true"><use href="#rose"/></svg><b>STOCK</b><span lang="hi">स्टॉक</span></a></li>
+<li><a href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><b>CALL</b><span lang="hi">कॉल करें</span></a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Ramdhan%20Market%2C%20Khazanchi%20Road%2C%20Patna%20800004" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><b>DIRECTIONS</b><span lang="hi">रास्ता</span></a></li>
+<li><button type="button" data-ask><svg aria-hidden="true"><use href="#i-chat"/></svg><b>ASK</b><span lang="hi">पूछें</span></button></li>
+<li><a href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg><b>CONTACT</b><span lang="hi">संपर्क</span></a></li>
+</ul></nav>
 <style>
 .potm{background:linear-gradient(120deg,#FFF6E2,#E3F6F4);border-bottom:1px solid var(--rule)}
 .potm .w{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,36px);align-items:center;padding-block:clamp(22px,3vw,34px)}
@@ -253,8 +279,8 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
   <div class="w">
     <div class="sec-head">
       <span class="hi-line" lang="hi">पेपर काउंटर</span>
-      <h2 data-hi="ग्रेड चुनिए, नाप तय कीजिए, टोकरी में डालिए।">Choose a grade, set it up, add it to your basket.</h2>
-      <p class="lede" data-hi="GSM, साइज़ और मात्रा चुनते ही वज़न का हिसाब दिखेगा। पूरी टोकरी एक बार में हमारे दफ़्तर भेजिए, आज का भाव हम बताएँगे।">Pick the GSM, size and quantity and the weight is worked out as you go. Send the whole basket to our office in one go and we reply with today's rate.</p>
+      <h2 data-hi="ग्रेड चुनिए, नाप तय कीजिए, आज का भाव पूछिए।">Choose a grade, set it up, ask for today's rate.</h2>
+      <p class="lede" data-hi="GSM, साइज़ और मात्रा चुनते ही वज़न का हिसाब दिखेगा। फिर एक टैप में हमारे दफ़्तर से आज का भाव पूछिए।">Pick the GSM, size and quantity and the weight is worked out as you go. Then ask our office for today's rate in one tap.</p>
     </div>
     <div class="making">
       <div class="row"><h3 data-hi="आप क्या बना रहे हैं?">What are you making?</h3><span class="lab" data-hi="चुनिए, हम सही पेपर पहले से भर देंगे">Pick one and we set the right paper for you</span></div>
@@ -263,7 +289,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <div class="jobnote" id="jobNote" hidden></div>
     </div>
     <div class="counter">
-      <div class="gcol"><div class="gfil" id="gfil" role="group" aria-label="Filter grades"></div><div class="glist" id="glist" role="tablist" aria-label="Paper grades"></div><button type="button" class="btn ghost qobtn" id="qoOpen"><span data-hi="जल्दी ऑर्डर: सूची लिखें">Quick order: type a list</span></button></div>
+      <div class="gcol"><div class="gfil" id="gfil" role="group" aria-label="Filter grades"></div><div class="glist" id="glist" role="tablist" aria-label="Paper grades"></div><button type="button" class="btn ghost qobtn" id="qoOpen" hidden><span data-hi="जल्दी ऑर्डर: सूची लिखें">Quick order: type a list</span></button></div>
       <div class="gd" id="gd" role="tabpanel" aria-live="polite"></div>
     </div>
     <div class="cmp" id="cmp" hidden></div>
@@ -359,7 +385,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
     <div class="sec-head">
       <span class="hi-line" lang="hi">गोदाम में उपलब्ध माल</span>
       <h2 data-hi="क्या माल है, और किस गोदाम में।">What's in stock, and in which godown.</h2>
-      <p class="lede" data-hi="पेपर, GSM या गोदाम से खोजें। किसी भी माल को सीधे टोकरी में जोड़ें।">Search by paper, GSM or godown, and add any item straight to your basket.</p>
+      <p class="lede" data-hi="पेपर, GSM या गोदाम से खोजें। किसी भी माल के बारे में एक टैप में पूछें।">Search by paper, GSM or godown, and ask about any item in one tap.</p>
     </div>
     <div class="stools">
       <div class="field grow"><label for="sq" data-hi="खोजें">Search</label><input id="sq" type="search" autocomplete="off" placeholder="Maplitho 70, duplex, kraft" data-hi-ph="मैपलिथो 70, डुप्लेक्स, क्राफ़्ट"></div>
@@ -512,10 +538,10 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
   <div class="w">
     <div class="sec-head">
       <span class="hi-line" lang="hi">ऑर्डर कैसे होता है</span>
-      <h2 data-hi="टोकरी से डिस्पैच तक, चार कदम।">From basket to dispatch in four steps.</h2>
+      <h2 data-hi="पूछताछ से डिस्पैच तक, चार कदम।">From enquiry to dispatch in four steps.</h2>
     </div>
     <ol class="steps">
-      <li><span class="n" lang="hi">१</span><h3 data-hi="टोकरी भेजिए">Send your basket</h3><p data-hi="पेपर, GSM, साइज़ और मात्रा चुनकर टोकरी ईमेल करें, या कॉल पर बताएँ।">Choose paper, GSM, size and quantity, then email the basket or read it out on a call.</p></li>
+      <li><span class="n" lang="hi">१</span><h3 data-hi="पूछताछ भेजिए">Send your enquiry</h3><p data-hi="पेपर, GSM, साइज़ और मात्रा चुनकर ईमेल करें, या कॉल पर बताएँ।">Choose paper, GSM, size and quantity, then email it to us or read it out on a call.</p></li>
       <li><span class="n" lang="hi">२</span><h3 data-hi="कोटेशन पाइए">Get a quotation</h3><p data-hi="हम स्टॉक पक्का करके आज का भाव बताते हैं।">We confirm stock and share today's rate.</p></li>
       <li><span class="n" lang="hi">३</span><h3 data-hi="पुष्टि और भुगतान">Confirm and pay</h3><p data-hi="कोटेशन मंज़ूर करें, पूरा भुगतान करें और डिलीवरी की जानकारी दें।">Approve the quotation, pay in full and share delivery details.</p></li>
       <li><span class="n" lang="hi">४</span><h3 data-hi="बिल के साथ डिस्पैच">Dispatch with invoice</h3><p data-hi="आपका पेपर गिना, पैक और बिल होकर रवाना होता है।">Your paper is counted, packed, billed and sent on its way.</p></li>
@@ -781,7 +807,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
             <div class="field full"><label for="qC" data-hi="फ़र्म और डिलीवरी का शहर">Firm and delivery city</label><input id="qC" autocomplete="organization"></div>
             <div class="field full"><label for="qM" data-hi="आपको क्या चाहिए?">What do you need?</label><textarea id="qM" rows="4" placeholder="Maplitho 70 GSM, 23×36, 40 reams" data-hi-ph="मैपलिथो 70 GSM, 23×36, 40 रीम"></textarea></div>
             <p class="err full" id="qE" role="alert"></p>
-            <div class="full" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn act" type="submit"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-hi="पूछताछ भेजें">Send enquiry</span></button><span class="cnote" data-hi="कई पेपर चाहिए? ऊपर टोकरी बनाइए।">Need several papers? Build a basket above.</span></div>
+            <div class="full" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center"><button class="btn act" type="submit"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-hi="पूछताछ भेजें">Send enquiry</span></button><span class="cnote" data-hi="कई पेपर चाहिए? सब ऊपर के बॉक्स में लिख दें।">Need several papers? List them all in the box above.</span></div>
           </form>
         </div>
         <div role="tabpanel" id="cp-h" aria-labelledby="ct-h" hidden>
@@ -908,7 +934,7 @@ footer .om{font:400 20px var(--disp);color:#F7C65A}
 <nav class="mbar" aria-label="Quick actions">
   <a href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="कॉल">Call</span></a>
   <button type="button" class="mid" data-ask><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-hi="पूछें">Ask</span></button>
-  <button type="button" id="bagOpen2"><svg aria-hidden="true"><use href="#i-bag"/></svg><span data-hi="टोकरी">Basket</span><b id="bagCount2"></b></button>
+  <a href="#stores"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-hi="स्टोर">Stores</span></a><button type="button" id="bagOpen2" hidden><b id="bagCount2"></b></button>
 </nav>
 
 <div id="bagLayer" hidden>
@@ -945,6 +971,7 @@ footer .om{font:400 20px var(--disp);color:#F7C65A}
   <div class="nav2"><button type="button" id="lbPrev" aria-label="Previous award">‹</button><span id="lbN"></span><button type="button" id="lbClose" data-hi="बंद करें">Close</button><button type="button" id="lbNext" aria-label="Next award">›</button></div></div>
 </div>
 <div id="toastHost"></div>
+<button type="button" class="totop" id="toTop" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 <style>
 /* bright pass: peacock gradient bands, marigold-gold actions, one glow behind the fan */
 .hero{background:linear-gradient(135deg,#065661 0%,#0B7A84 42%,#13A3A8 100%)}
@@ -1010,6 +1037,39 @@ footer .om{font:400 20px var(--disp);color:#F7C65A}
 .msg.bot{animation:slideL .4s cubic-bezier(.2,.8,.2,1)}.msg.me{animation:slideR .4s cubic-bezier(.2,.8,.2,1)}
 @media print{.rv-on .sl,.rv-on .stag>*{opacity:1!important;transform:none!important}}
 @media (prefers-reduced-motion:reduce){.ticker .track{animation:none;flex-wrap:wrap;width:auto}}
+</style>
+<style>
+/* heritage pass: the jaali lattice, gold ornaments, jharokha arches and chhatri skyline of the earlier Kundan site */
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23E9C987' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M24 2 L46 24 L24 46 L2 24 Z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M24 17 Q28 24 24 31 Q20 24 24 17Z M17 24 Q24 20 31 24 Q24 28 17 24Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='48' cy='0' r='4'/%3E%3Ccircle cx='0' cy='48' r='4'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#065661 0%,#0B7A84 42%,#13A3A8 100%);background-size:48px 48px,auto}
+.values,#contact{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23E9C987' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M24 2 L46 24 L24 46 L2 24 Z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M24 17 Q28 24 24 31 Q20 24 24 17Z M17 24 Q24 20 31 24 Q24 28 17 24Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='48' cy='0' r='4'/%3E%3Ccircle cx='0' cy='48' r='4'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(140deg,#065661,#0B7A84 55%,#119AA0);background-size:48px 48px,auto}
+#awards{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23E9C987' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M24 2 L46 24 L24 46 L2 24 Z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M24 17 Q28 24 24 31 Q20 24 24 17Z M17 24 Q24 20 31 24 Q24 28 17 24Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='48' cy='0' r='4'/%3E%3Ccircle cx='0' cy='48' r='4'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,#05434B,#075A63);background-size:48px 48px,auto}
+#ideas{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23E9C987' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M24 2 L46 24 L24 46 L2 24 Z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M24 17 Q28 24 24 31 Q20 24 24 17Z M17 24 Q24 20 31 24 Q24 28 17 24Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='48' cy='0' r='4'/%3E%3Ccircle cx='0' cy='48' r='4'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,#05434B,#0B7A84);background-size:48px 48px,auto}
+.policy{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23E9C987' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M24 2 L46 24 L24 46 L2 24 Z'/%3E%3Ccircle cx='24' cy='24' r='7'/%3E%3Cpath d='M24 17 Q28 24 24 31 Q20 24 24 17Z M17 24 Q24 20 31 24 Q24 28 17 24Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='48' cy='0' r='4'/%3E%3Ccircle cx='0' cy='48' r='4'/%3E%3Ccircle cx='48' cy='48' r='4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(135deg,#075A63,#0B8C94);background-size:48px 48px,auto}
+.hero .w{padding-bottom:clamp(20px,3vw,36px)}
+.skyline{display:block;width:100%;height:clamp(46px,7vw,84px);color:var(--paper);position:relative;margin-top:-4px}
+.topline{height:6px;background:linear-gradient(#C9A45C 0 2px,transparent 2px 4px,#C9A45C 4px 5px,transparent 5px)}
+.sec-head h2::after{content:"";display:block;width:180px;height:18px;margin-top:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 18'%3E%3Cg fill='none' stroke='%23C9A45C' stroke-width='1'%3E%3Cpath d='M0 9 H66 M114 9 H180'/%3E%3Cpath d='M70 9 L76 4 L82 9 L76 14 Z M98 9 L104 4 L110 9 L104 14 Z'/%3E%3C/g%3E%3Cg fill='%23C9A45C'%3E%3Cellipse cx='90' cy='3.5' rx='2' ry='3.5'/%3E%3Cellipse cx='90' cy='14.5' rx='2' ry='3.5'/%3E%3Cellipse cx='84.5' cy='9' rx='3.5' ry='2'/%3E%3Cellipse cx='95.5' cy='9' rx='3.5' ry='2'/%3E%3Ccircle cx='90' cy='9' r='2'/%3E%3C/g%3E%3C/svg%3E") left center/contain no-repeat}
+.values .sk::after{content:"";display:block;width:180px;height:18px;margin:12px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 18'%3E%3Cg fill='none' stroke='%23C9A45C' stroke-width='1'%3E%3Cpath d='M0 9 H66 M114 9 H180'/%3E%3Cpath d='M70 9 L76 4 L82 9 L76 14 Z M98 9 L104 4 L110 9 L104 14 Z'/%3E%3C/g%3E%3Cg fill='%23C9A45C'%3E%3Cellipse cx='90' cy='3.5' rx='2' ry='3.5'/%3E%3Cellipse cx='90' cy='14.5' rx='2' ry='3.5'/%3E%3Cellipse cx='84.5' cy='9' rx='3.5' ry='2'/%3E%3Cellipse cx='95.5' cy='9' rx='3.5' ry='2'/%3E%3Ccircle cx='90' cy='9' r='2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.brand b{font:600 19px/1 "Cinzel","Rozha One",serif;letter-spacing:.1em;text-transform:uppercase}
+html[lang=hi] .brand b{font:400 21px/1 var(--disp);letter-spacing:0;text-transform:none}
+.greet{font-size:22px}
+.steps li,.vals>div{position:relative;border-radius:50% 50% 16px 16px/62px 62px 16px 16px;padding-top:58px;text-align:center;justify-items:center;box-shadow:inset 0 0 0 1px rgba(201,164,92,.7),inset 0 0 0 7px var(--sheet),inset 0 0 0 8px rgba(201,164,92,.35)}
+.vals>div{box-shadow:inset 0 0 0 1px rgba(233,201,135,.6),inset 0 0 0 7px rgba(255,255,255,.02),inset 0 0 0 8px rgba(233,201,135,.25)}
+.steps li::before,.vals>div::before{content:"";position:absolute;top:-13px;left:50%;width:22px;height:28px;margin-left:-11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 28'%3E%3Cpath d='M11 0 V5 M4 16 Q4 8 11 5 Q18 8 18 16 Z M2 18 H20 M6 18 V26 M16 18 V26 M4 26 H18' fill='none' stroke='%23C9A45C' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='11' cy='1.8' r='1.8' fill='%23C9A45C'/%3E%3C/svg%3E") center/contain no-repeat}
+.gd,.panel,.fb,.cform,.stopcard,.making,.cmp,.spec{outline:1px solid rgba(201,164,92,.5);outline-offset:-8px}
+.aw .mat{box-shadow:0 0 0 8px #0E8A94,0 0 0 9px rgba(233,201,135,.6),0 0 0 14px rgba(5,67,75,.6),0 0 0 15px rgba(233,201,135,.35),0 24px 40px -20px rgba(0,0,0,.7)}
+.hcall{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;background:var(--neel);color:#fff;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.hcall svg{width:18px;height:18px;color:#FFD06A}
+@media (max-width:1180px){.hcall span{display:none}.hcall{padding:0 12px}}
+@media (max-width:760px){.hcall{display:none}}
+.tsize{display:inline-flex;border:1.5px solid var(--rule);border-radius:999px;padding:3px}
+.tsize button{border:0;background:none;border-radius:999px;min-width:36px;min-height:36px;padding:0 8px;cursor:pointer;font-weight:700;color:var(--neel-ink)}
+.tsize button[data-size="1.12"]{font-size:17px}.tsize button[data-size="1.24"]{font-size:19px}
+.tsize button[aria-pressed=true]{background:var(--kraft-l);color:var(--brass-ink)}
+@media (max-width:520px){.tsize button[data-size="1.24"]{display:none}}
+.totop{position:fixed;z-index:49;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));width:50px;height:50px;border-radius:50%;border:1.5px solid #C9A45C;background:var(--sheet);color:var(--neel-ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 24px -10px rgba(4,30,34,.5)}
+.totop svg{width:24px;height:24px}
+@media (max-width:760px){.totop{bottom:76px}}
 </style>
 <script>
 {
@@ -1126,7 +1186,7 @@ const FAQS=[
 [['What is duplex board, and grey back or white back?','डुप्लेक्स बोर्ड क्या है, ग्रे बैक लूँ या व्हाइट बैक?'],['Duplex board has a coated white top for printing. Grey back is economical and suits most cartons. White back is used when the inside of the box will be seen.','डुप्लेक्स बोर्ड की ऊपरी सतह छपाई के लिए सफ़ेद और कोटेड होती है। ग्रे बैक किफ़ायती है और ज़्यादातर कार्टन के लिए ठीक है। जब डिब्बे का अंदर का हिस्सा दिखना हो तब व्हाइट बैक लें।']],
 [['How do I work out the weight of a ream?','रीम का वज़न कैसे निकालें?'],['Multiply length by width in inches, multiply by the GSM, then divide by 3100. A ream of 23×36″ at 70 GSM weighs about 18.7 kg. The weight calculator on this page does it for you.','लंबाई × चौड़ाई (इंच में) × GSM को 3100 से भाग दें। जैसे 23×36″ और 70 GSM की एक रीम लगभग 18.7 किलो की होती है। इस पेज का वज़न कैलकुलेटर यह आपके लिए कर देता है।']],
 [['Do you offer credit?','क्या आप उधार देते हैं?'],['No. Every order is paid in full at the time of purchase, by UPI, bank transfer or cash. Working without credit keeps accounts simple and rates fair for everyone.','नहीं। हर ऑर्डर का पूरा भुगतान ख़रीद के समय UPI, बैंक ट्रांसफ़र या नकद से होता है। बिना उधार काम करने से हिसाब सरल और सबके लिए भाव सही रहते हैं।']],
-[['Why are rates not shown on the website?','वेबसाइट पर भाव क्यों नहीं दिखते?'],['Paper rates move with mill prices, so we quote fresh for every order. Send your basket or call us and we reply with the day\'s rate.','पेपर के भाव मिल के दामों के साथ बदलते हैं, इसलिए हम हर ऑर्डर पर ताज़ा भाव बताते हैं। अपनी टोकरी भेजें या कॉल करें, हम उस दिन का भाव बताएँगे।']],
+[['Why are rates not shown on the website?','वेबसाइट पर भाव क्यों नहीं दिखते?'],['Paper rates move with mill prices, so we quote fresh for every order. Send an enquiry or call us and we reply with the day\'s rate.','पेपर के भाव मिल के दामों के साथ बदलते हैं, इसलिए हम हर ऑर्डर पर ताज़ा भाव बताते हैं। पूछताछ भेजें या कॉल करें, हम उस दिन का भाव बताएँगे।']],
 [['Is the paper original mill stock?','क्या पेपर असली मिल का माल है?'],['Yes. As authorised distributors of J. K. Paper Ltd. and The Sirpur Paper Mills Ltd., we supply original mill packing with a proper invoice on every order.','हाँ। J. K. Paper Ltd. और The Sirpur Paper Mills Ltd. के अधिकृत वितरक होने के नाते हम असली मिल पैकिंग, हर ऑर्डर पर पक्के बिल के साथ देते हैं।']]
 ];
 const ISSUES=[
@@ -1202,7 +1262,7 @@ let lastG=null;function renderGD(){const g=GR[curG],c=cfg[curG],r=resultText(cur
   $('#gd').innerHTML=`<div class="gd-top"><div><h3>${esc(T(g.n))}</h3><div class="hi-line">${esc(L()?g.n[0]:g.n[1])}</div><p>${esc(T(g.d))}</p><dl class="specs"><dt>GSM</dt><dd>${range(g)}</dd><dt>${T(['Sizes','साइज़'])}</dt><dd>${esc(g.sz.map(szName).join(', '))}</dd><dt>${T(['Packing','पैकिंग'])}</dt><dd>${esc(T(g.pk))}</dd><dt>${T(['Best for','उपयोग'])}</dt><dd>${esc(T(g.use))}</dd></dl></div><div class="swatch" style="--bg:${g.bg}" aria-hidden="true"><i></i><i></i><i></i></div></div>
   <div class="cfg">${chips('gsm',g.gsm.map(v=>[v,v]),c.gsm,'GSM')}${chips('size',g.sz.map(s=>[s,szName(s)]),c.size,T(['Sheet size','शीट साइज़']))}${g.fin.length>1?chips('fin',g.fin.map((f,i)=>[i,T(f)]),c.fin,T(['Finish','फ़िनिश'])):''}
   <div class="qtyrow"><div><span class="lab" id="qlab">${T(['Quantity','मात्रा'])}</span><div class="step" style="margin-top:8px"><button type="button" data-q="-1" aria-label="${T(['Less','कम'])}">−</button><input id="gq" type="number" inputmode="numeric" min="1" value="${c.qty}" aria-labelledby="qlab"><button type="button" data-q="1" aria-label="${T(['More','ज़्यादा'])}">+</button></div></div>${g.u.length>1?`<div class="field"><label for="gu">${T(['Unit','इकाई'])}</label><select id="gu">${g.u.map(u=>`<option value="${u}"${u===c.unit?' selected':''}>${T(UN[u])}</option>`).join('')}</select></div>`:`<div><span class="lab">${T(['Unit','इकाई'])}</span><div style="min-height:46px;margin-top:8px;display:flex;align-items:center;font-weight:600">${T(UN[c.unit])}</div></div>`}</div>
-  <div class="result"><div><div class="kg" id="gkg">${esc(r[0])}</div><small id="gsm2">${esc(r[1])}</small></div><div class="acts"><label class="cmpbox"><input type="checkbox" id="gcmp"${cmp.indexOf(curG)>=0?' checked':''}> ${T(['Compare','तुलना करें'])}</label><button class="btn act" type="button" id="gadd"><svg aria-hidden="true"><use href="#i-bag"/></svg><span>${T(['Add to basket','टोकरी में डालें'])}</span></button></div></div></div>`}
+  <div class="result"><div><div class="kg" id="gkg">${esc(r[0])}</div><small id="gsm2">${esc(r[1])}</small></div><div class="acts"><label class="cmpbox"><input type="checkbox" id="gcmp"${cmp.indexOf(curG)>=0?' checked':''}> ${T(['Compare','तुलना करें'])}</label><button class="btn act" type="button" id="gadd"><svg aria-hidden="true"><use href="#i-mail"/></svg><span>${T(["Ask for today's rate",'आज का भाव पूछें'])}</span></button></div></div></div>`}
 function updResult(){const r=resultText(curG);$('#gkg').textContent=r[0];$('#gsm2').textContent=r[1]}
 function selectGrade(k,opts,scroll){curG=k;Object.assign(cfg[k],opts||{});renderGList();renderGD();if(scroll)goTo('#counter')}
 $('#glist').addEventListener('click',e=>{const b=e.target.closest('.gbtn');if(b){curG=b.dataset.k;renderGList();renderGD();$('#glist [aria-selected=true]').focus()}});
@@ -1291,8 +1351,8 @@ function renderStock(){
     $('#seT').textContent=stock.items.length?T(['Nothing matches that search','इस खोज से कुछ नहीं मिला']):T(["Today's stock list is being prepared",'आज की स्टॉक सूची तैयार हो रही है']);
     $('#seP').textContent=stock.items.length?T(['Try another paper, GSM or godown, or ask us directly. We can often arrange it.','कोई दूसरा पेपर, GSM या गोदाम आज़माएँ, या सीधे पूछें। अक्सर हम इंतज़ाम कर देते हैं।']):T(["Our godown-wise stock will appear here shortly. Until then, call the Patna office on "+OFFICE_S+" for today's availability.",'गोदाम-वार स्टॉक जल्द ही यहाँ दिखेगा। तब तक आज की उपलब्धता के लिए पटना कार्यालय '+OFFICE_S+' पर कॉल करें।']);return}
   em.hidden=true;list.hidden=false;
-  list.innerHTML=`<div class="srow h" role="row"><span role="columnheader">${T(['Paper','पेपर'])}</span><span role="columnheader">GSM</span><span role="columnheader">${T(['Size','साइज़'])}</span><span role="columnheader">${T(['Godown','गोदाम'])}</span><span role="columnheader">${T(['Availability','उपलब्धता'])}</span><span role="columnheader"><span class="sr">${T(['Add','जोड़ें'])}</span></span></div>`+shown.map(([it,i])=>{const q=Number(it.qty),low=q<lim;const txt=stock.showQty?nf(q,0)+' '+esc(unitName(mapUnit(it.unit)||it.unit||'')):low?T(['Limited stock','सीमित स्टॉक']):T(['In stock','उपलब्ध']);
-    return`<div class="srow" role="row"><span class="pn" role="cell">${esc(it.paper)}${it.mill?`<small>${esc(it.mill)}</small>`:''}</span><span role="cell">${esc(it.gsm||'–')}</span><span role="cell">${esc(normSize(it.size)||'–')}</span><span class="wh" role="cell">${esc(it.w||'')}</span><span role="cell"><span class="badge${low?' low':''}">${txt}</span></span><span role="cell"><button type="button" class="btn" data-si="${i}">${T(['Add','जोड़ें'])}</button></span></div>`}).join('');
+  list.innerHTML=`<div class="srow h" role="row"><span role="columnheader">${T(['Paper','पेपर'])}</span><span role="columnheader">GSM</span><span role="columnheader">${T(['Size','साइज़'])}</span><span role="columnheader">${T(['Godown','गोदाम'])}</span><span role="columnheader">${T(['Availability','उपलब्धता'])}</span><span role="columnheader"><span class="sr">${T(['Enquire','पूछें'])}</span></span></div>`+shown.map(([it,i])=>{const q=Number(it.qty),low=q<lim;const txt=stock.showQty?nf(q,0)+' '+esc(unitName(mapUnit(it.unit)||it.unit||'')):low?T(['Limited stock','सीमित स्टॉक']):T(['In stock','उपलब्ध']);
+    return`<div class="srow" role="row"><span class="pn" role="cell">${esc(it.paper)}${it.mill?`<small>${esc(it.mill)}</small>`:''}</span><span role="cell">${esc(it.gsm||'–')}</span><span role="cell">${esc(normSize(it.size)||'–')}</span><span class="wh" role="cell">${esc(it.w||'')}</span><span role="cell"><span class="badge${low?' low':''}">${txt}</span></span><span role="cell"><button type="button" class="btn" data-si="${i}">${T(['Enquire','पूछें'])}</button></span></div>`}).join('');
   const up=$('#supd');if(stock.updated){up.hidden=false;const d=new Date(stock.updated+'T12:00:00');up.textContent=T(['Stock list updated on ','स्टॉक सूची अपडेट: '])+d.toLocaleDateString(L()?'hi-IN':'en-IN',{day:'numeric',month:'long',year:'numeric'})+'. '+T(['Please confirm availability before ordering.','ऑर्डर से पहले उपलब्धता पक्की कर लें।'])}else up.hidden=true}
 $('#sq').addEventListener('input',e=>{sf.q=e.target.value;renderStock()});
 $('#sw').addEventListener('change',e=>{sf.w=e.target.value;renderStock()});
@@ -1458,7 +1518,7 @@ function answer(raw){
   const A=p=>p[li],P=(...ps)=>ps.map(p=>`<p>${esc(A(p))}</p>`).join(''),has=(...w)=>w.some(x=>q.indexOf(x)>=0);
   const R=(h,acts)=>({h,acts:acts||[],li});
   const callAct={l:A(['Call the office','दफ़्तर को कॉल करें']),href:'tel:'+OFFICE};
-  const basketAct={l:A(['Open my basket','मेरी टोकरी खोलें']),f:openBag};
+  const basketAct={l:A(['Send an enquiry','पूछताछ भेजें']),f:()=>{showContact('ct-q');goTo('#contact')}};
   const gname=k=>GR[k].n[li];
 
   /* weight */
@@ -1473,7 +1533,7 @@ function answer(raw){
   if(has('thank','dhanyavad','dhanyawad','shukriya','धन्यवाद','शुक्रिया'))return R(P(['Happy to help. शुभ लाभ!','आपकी सेवा में हमेशा। शुभ लाभ!']));
   if(has('credit','udhar','udhaar','उधार','baad me','later'))return R(P(['No credit, ever. Every order is paid in full at the time of purchase, by UPI, bank transfer or cash at the counter.','उधार कभी नहीं। हर ऑर्डर का पूरा भुगतान ख़रीद के समय UPI, बैंक ट्रांसफ़र या काउंटर पर नकद से होता है।'],['It keeps our accounts clean and our rates fair for every customer.','इससे हमारा हिसाब साफ़ और हर ग्राहक के लिए भाव सही रहते हैं।']),[{l:A(['Read our payment policy','भुगतान नीति पढ़ें']),f:()=>goTo('#order')}]);
   if(has('payment','upi','bank','cash','neft','rtgs','भुगतान','पेमेंट','नकद',' pay '))return R(P(['We accept UPI, bank transfer and cash at the counter. Every order is paid in full at the time of purchase; there is no credit.','हम UPI, बैंक ट्रांसफ़र और काउंटर पर नकद लेते हैं। हर ऑर्डर का पूरा भुगतान ख़रीद के समय होता है; उधार नहीं।']));
-  if(has('price','rate','cost','bhav','bhaav','daam',' dam ','keemat','kimat','kitne ka','kitna ka','भाव','दाम','कीमत','क़ीमत','रेट','कितने का'))return R(P(["Paper rates move with mill prices, so we quote fresh for each order instead of listing prices here.","पेपर के भाव मिल के दामों के साथ बदलते हैं, इसलिए हम यहाँ भाव लिखने के बजाय हर ऑर्डर पर ताज़ा भाव बताते हैं।"],[`Add what you need to your basket and send it, or call ${OFFICE_S}, and our office replies with today's rate.`,`जो चाहिए उसे टोकरी में डालकर भेजें, या ${OFFICE_S} पर कॉल करें, दफ़्तर आज का भाव बताएगा।`]),[basketAct,{l:A(['Go to the paper counter','पेपर काउंटर पर जाएँ']),f:()=>goTo('#counter')},callAct]);
+  if(has('price','rate','cost','bhav','bhaav','daam',' dam ','keemat','kimat','kitne ka','kitna ka','भाव','दाम','कीमत','क़ीमत','रेट','कितने का'))return R(P(["Paper rates move with mill prices, so we quote fresh for each order instead of listing prices here.","पेपर के भाव मिल के दामों के साथ बदलते हैं, इसलिए हम यहाँ भाव लिखने के बजाय हर ऑर्डर पर ताज़ा भाव बताते हैं।"],[`Send a quick enquiry with what you need, or call ${OFFICE_S}, and our office replies with today's rate.`,`जो चाहिए उसकी पूछताछ भेजें, या ${OFFICE_S} पर कॉल करें, दफ़्तर आज का भाव बताएगा।`]),[basketAct,{l:A(['Go to the paper counter','पेपर काउंटर पर जाएँ']),f:()=>goTo('#counter')},callAct]);
   if(has('stock','available','availab','uplabdh','स्टॉक','उपलब्ध','godown','गोदाम','hai kya','है क्या')){
     const gk=GK.find(k=>q.indexOf(GR[k].n[0].toLowerCase())>=0||q.indexOf(GR[k].n[1])>=0);
     const rows=stock.items.filter(it=>Number(it.qty)>0&&(!gk||gradeOf(it.paper)===gk));
@@ -1484,7 +1544,7 @@ function answer(raw){
   if(has('timing','hours','open ','close','sunday','khula','khulta','band ','खुला','खुलता','बंद','समय'))return R(P([`Please call the Patna office on ${OFFICE_S} before you visit and they will confirm the day's timings.`,`आने से पहले पटना कार्यालय ${OFFICE_S} पर कॉल कर लें, वे उस दिन का समय बता देंगे।`]),[callAct]);
   if(has('minimum','min order','small order','kam se kam','कम से कम','थोड़ा','few reams'))return R(P(['No order is too small or too big. Some customers buy a few reams, others buy by the tonne, and every one gets the same fair rate.','कोई ऑर्डर छोटा या बड़ा नहीं। कोई कुछ रीम लेता है, कोई टनों में, और हर किसी को वही उचित भाव मिलता है।']),[{l:A(['Start an order','ऑर्डर शुरू करें']),f:()=>goTo('#counter')}]);
   if(has('address','where','location','shop','store','map','direction','kahan','kaha ','pata','dukan','dukaan','पता','कहाँ','कहां','दुकान','रास्ता','गोरखपुर','gorakhpur','ranchi','राँची','रांची'))return R(P(['Head office and store: Ramdhan Market, Khazanchi Road, Patna 800 004, Bihar.','मुख्य कार्यालय और स्टोर: रामधन मार्केट, खज़ांची रोड, पटना 800 004, बिहार।'],['Gorakhpur branch: House No. 51, Betiahata South, Awas Vikas Colony, near Amrawati Hospital, Gorakhpur 273 005.','गोरखपुर शाखा: मकान नं. 51, बेतियाहाता दक्षिण, आवास विकास कॉलोनी, अमरावती अस्पताल के पास, गोरखपुर 273 005।'],['Ranchi and Jharkhand are supplied from our Patna office.','राँची और झारखंड में सप्लाई हमारे पटना कार्यालय से होती है।']),[{l:A(['Patna on Google Maps','पटना, Google Maps पर']),href:MAPQ(STORES[0].q)},{l:A(['Gorakhpur on Google Maps','गोरखपुर, Google Maps पर']),href:MAPQ(STORES[1].q)}]);
-  if(has('email','mail','ईमेल','मेल'))return R(P([`Write to us at ${EMAIL}. For an order, the basket on this page prepares the email for you.`,`हमें ${EMAIL} पर लिखें। ऑर्डर के लिए इस पेज की टोकरी ईमेल तैयार कर देती है।`]),[{l:EMAIL,href:'mailto:'+EMAIL},basketAct]);
+  if(has('email','mail','ईमेल','मेल'))return R(P([`Write to us at ${EMAIL}. For an order, the enquiry form on this page prepares the email for you.`,`हमें ${EMAIL} पर लिखें। ऑर्डर के लिए इस पेज का पूछताछ फ़ॉर्म ईमेल तैयार कर देता है।`]),[{l:EMAIL,href:'mailto:'+EMAIL},basketAct]);
   if(has('phone','number','call','contact','mobile','whatsapp','नंबर','फ़ोन','फोन','कॉल','संपर्क','मोबाइल'))return R(P(['Here are our numbers:','हमारे नंबर:'])+'<ul>'+CONTACTS.map(c=>`<li>${esc(c.who[li])}: <a class="tel" href="tel:${c.tel}">${esc(c.show)}</a></li>`).join('')+'</ul>',[callAct]);
   if(has('award','honour','honor','trophy','सम्मान','पुरस्कार','अवॉर्ड'))return R(P(["Nine honours from 2014 to 2019, from J. K. Paper Ltd., APRIL Group, the Bihar Paper Merchants' Association and the Paper Welfare Society U.P., including J. K. Paper's award for the highest growth in outsource in the North Zone (2016–17).",'2014 से 2019 तक नौ सम्मान: J. K. Paper Ltd., APRIL Group, बिहार पेपर मर्चेंट्स एसोसिएशन और पेपर वेलफ़ेयर सोसाइटी उ.प्र. से, जिनमें उत्तर क्षेत्र में आउटसोर्स में सर्वाधिक वृद्धि (2016–17) का J. K. Paper पुरस्कार भी है।']),[{l:A(['See the awards','सम्मान देखें']),f:()=>goTo('#awards')}]);
   if(has('owner','founder','proprietor','khemka','malik','who runs','history','story','मालिक','खेमका','संस्थापक','कहानी','इतिहास'))return R(P(['Gajmukh Trading was started from scratch by Ganesh Kumar Khemka, who runs it as proprietor. You can reach him on +91 76329 98251 or +91 94310 15226.','गजमुख ट्रेडिंग की शुरुआत गणेश कुमार खेमका ने शून्य से की, और वे ही प्रोपराइटर हैं। उनसे +91 76329 98251 या +91 94310 15226 पर बात कर सकते हैं।']),[{l:A(['Read our story','हमारी कहानी पढ़ें']),f:()=>goTo('#story')}]);
@@ -1496,14 +1556,14 @@ function answer(raw){
 
   let best=null,bl=0;JOBS.forEach(j=>j.kw.forEach(k=>{if(k.length>bl&&q.indexOf(k)>=0){best=j;bl=k.length}}));
   if(best){const j=best,g=GR[j.g];return R(P([`For ${j.n[0].toLowerCase()}, go for ${g.n[0]} at ${j.t[1]} GSM. For a lower cost choose ${j.t[0]} GSM; for a premium feel, ${j.t[2]} GSM.`,`${j.n[1]} के लिए ${g.n[1]} ${j.t[1]} GSM लें। कम लागत के लिए ${j.t[0]} GSM, और प्रीमियम एहसास के लिए ${j.t[2]} GSM।`],j.why,j.tips[0]),
-    [{l:A([`Add ${g.n[0]} ${j.t[1]} GSM to basket`,`${g.n[1]} ${j.t[1]} GSM टोकरी में डालें`]),f:()=>addItem({g:j.g,gsm:j.t[1],size:j.sz,fin:0,qty:g.u[0]==='kg'?100:10,unit:g.u[0]})},{l:A(['Open in the counter','काउंटर में खोलें']),f:()=>{curJob=JOBS.indexOf(j);curCat=j.c;renderJobs();selectGrade(j.g,{gsm:j.t[1],size:j.sz},true)}}])}
+    [{l:A([`Ask the rate for ${g.n[0]} ${j.t[1]} GSM`,`${g.n[1]} ${j.t[1]} GSM का भाव पूछें`]),f:()=>addItem({g:j.g,gsm:j.t[1],size:j.sz,fin:0,qty:g.u[0]==='kg'?100:10,unit:g.u[0]})},{l:A(['Open in the counter','काउंटर में खोलें']),f:()=>{curJob=JOBS.indexOf(j);curCat=j.c;renderJobs();selectGrade(j.g,{gsm:j.t[1],size:j.sz},true)}}])}
 
   const gk=GK.find(k=>q.indexOf(GR[k].n[0].toLowerCase())>=0||q.indexOf(GR[k].n[1])>=0||(k==='maplitho'&&has('map litho'))||(k==='duplex'&&has('duplex','board','बोर्ड')));
   if(gk){const g=GR[gk];return R(P([`${g.n[0]}: ${g.d[0]}`,`${g.n[1]}: ${g.d[1]}`],[`GSM ${range(g)} · sizes ${g.sz.join(', ')} · ${g.pk[0].toLowerCase()}. Best for ${g.use[0].toLowerCase()}.`,`GSM ${range(g)} · साइज़ ${g.sz.map(s=>SZN[s]?SZN[s][1]:s).join(', ')} · ${g.pk[1]}। उपयोग: ${g.use[1]}।`]),
-    [{l:A([`Set up ${g.n[0]}`,`${g.n[1]} तैयार करें`]),f:()=>selectGrade(gk,{},true)},{l:A([`Add ${g.n[0]} ${g.def} GSM`,`${g.n[1]} ${g.def} GSM जोड़ें`]),f:()=>addItem(Object.assign({g:gk},cfg[gk],{gsm:g.def}))}])}
+    [{l:A([`Set up ${g.n[0]}`,`${g.n[1]} तैयार करें`]),f:()=>selectGrade(gk,{},true)},{l:A([`Ask the rate for ${g.n[0]} ${g.def} GSM`,`${g.n[1]} ${g.def} GSM का भाव पूछें`]),f:()=>addItem(Object.assign({g:gk},cfg[gk],{gsm:g.def}))}])}
   if(has('gsm','जीएसएम','thickness','motai','मोटाई','मोटा'))return R(P(FAQS[0][1]),[{l:A(['Feel the GSM','GSM का एहसास']),f:()=>{showSchool('t-feel');goTo('#school')}}]);
   if(has('ream','रीम','kitni sheet','कितनी शीट'))return R(P(FAQS[1][1]),[{l:A(['Weight calculator','वज़न कैलकुलेटर']),f:()=>{showSchool('t-calc');goTo('#school')}}]);
-  if(has('order','basket','टोकरी','ऑर्डर','kharid','ख़रीद','buy'))return R(P(['Pick papers in the counter and add them to your basket. Send the basket to us by email, or read it out on a call. We confirm stock and today\'s rate, you pay in full, and we dispatch with an invoice.','काउंटर में पेपर चुनकर टोकरी में डालें। टोकरी ईमेल से भेजें या कॉल पर बताएँ। हम स्टॉक और आज का भाव पक्का करते हैं, आप पूरा भुगतान करते हैं, और हम बिल के साथ माल भेजते हैं।']),[{l:A(['Go to the paper counter','पेपर काउंटर पर जाएँ']),f:()=>goTo('#counter')},basketAct]);
+  if(has('order','basket','टोकरी','ऑर्डर','kharid','ख़रीद','buy'))return R(P(["Pick a paper in the counter and press “Ask for today's rate”, send a quick enquiry, or call us. We confirm stock and today's rate, you pay in full, and we dispatch with an invoice.",'काउंटर में पेपर चुनकर “आज का भाव पूछें” दबाएँ, जल्दी पूछताछ भेजें या कॉल करें। हम स्टॉक और आज का भाव पक्का करते हैं, आप पूरा भुगतान करते हैं, और हम बिल के साथ माल भेजते हैं।']),[{l:A(['Go to the paper counter','पेपर काउंटर पर जाएँ']),f:()=>goTo('#counter')},basketAct]);
 
   return R(P(["I didn't catch that one. I can help with choosing paper for a job, GSM and weights, stock, rates, payment, our stores and phone numbers.",'यह मैं समझ नहीं पाया। मैं काम के हिसाब से पेपर, GSM और वज़न, स्टॉक, भाव, भुगतान, स्टोर और फ़ोन नंबर में मदद कर सकता हूँ।'],[`For anything else, our office answers on ${OFFICE_S}.`,`बाक़ी किसी भी बात के लिए हमारा दफ़्तर ${OFFICE_S} पर जवाब देता है।`]),[callAct,{l:A(['Send a quick enquiry','जल्दी पूछताछ भेजें']),f:()=>{showContact('ct-q');goTo('#contact')}}]);
 }
@@ -1609,6 +1669,18 @@ $('#hist').addEventListener('click',e=>{const b=e.target.closest('[data-re]');if
 const _rb=renderBag;renderBag=function(){_rb();renderHist()};
 $('#bagLayer').addEventListener('click',e=>{if(e.target.closest('#bSend')&&who.n.trim()&&who.p.trim()&&bag.length){if(!ref)orderText();const r=ref;if(!hist.length||hist[0].ref!==r){hist.unshift({ref:r,at:Date.now(),items:bag.map(b=>Object.assign({},b))});hist=hist.slice(0,5);store.set('gj-hist',hist)}}},true);
 
+
+/* ---------- one-tap enquiry in place of the basket (basket switched off for now) ---------- */
+addItem=function(it){const h=L(),nm=itemName(it),ds=itemDesc(it),sample=it.unit==='sample',w=weight(it);
+  const line=nm+(it.gsm?' '+it.gsm+' GSM':'')+(ds?', '+ds:'')+(sample?'':': '+it.qty+' '+unitName(it.unit)+(w&&w.kg!=null&&it.unit!=='kg'?' (≈ '+fmtKg(w.kg)+')':''));
+  const body=[sample?(h?'नमस्ते, कृपया इस पेपर की नमूना शीट भेजें:':'Hello, please send a sample sheet of:'):(h?'नमस्ते, कृपया इसका आज का भाव बताएँ:':"Hello, please share today's rate for:"),'',line,'',(h?'नाम: ':'Name: ')+(who.n||''),(h?'फ़ोन: ':'Phone: ')+(who.p||''),(h?'फ़र्म / शहर: ':'Firm / city: ')+(who.c||'')].join('\n');
+  openSheet(sample?T(['Your sample request is ready to send','आपका नमूना अनुरोध भेजने के लिए तैयार है']):T(['Your enquiry is ready to send','आपकी पूछताछ भेजने के लिए तैयार है']),(sample?(h?'नमूना: ':'Sample request: '):(h?'भाव पूछताछ: ':'Rate enquiry: '))+nm+(it.gsm?' '+it.gsm+' GSM':''),body)};
+/* ---------- text size ---------- */
+function setSize(v){document.body.style.zoom=v;$$('.tsize button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.size===String(v))));store.set('gj-size',v)}
+$$('.tsize button').forEach(b=>b.addEventListener('click',()=>setSize(b.dataset.size)));
+{const sv=store.get('gj-size',null);if(sv&&sv!=='1')setSize(sv)}
+/* ---------- back to top ---------- */
+{const tt=$('#toTop');const onS=()=>{tt.hidden=scrollY<900};addEventListener('scroll',onS,{passive:true});onS();tt.addEventListener('click',()=>{scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('.brand').focus()})}
 /* ---------- slide in on scroll ---------- */
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   const mark=(sel,cls)=>$$(sel).forEach(e=>e.classList.add(...cls.split(' ')));
@@ -1616,7 +1688,7 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce
   mark('.tabs','sl up');mark('#school .panel:not([hidden])','sl zoom');mark('.steps','stag');mark('.policy','sl zoom');
   mark('.values .sk','sl up');mark('.values .tr','sl up');mark('#vals','stag');mark('.story>div:first-child','sl left');mark('.reel','sl right');
   mark('#agrid','stag');mark('.voices>div','sl left');mark('.fb','sl right');mark('#storeList','stag');mark('.faqtool','sl up');mark('#faqList','stag');
-  mark('.chub>div:first-child','sl left');mark('.potm .w','sl up');mark('.ihead','sl up');mark('#itrack','stag side');mark('.cform','sl right');mark('.facts ul','stag');
+  mark('.chub>div:first-child','sl left');mark('.potm .w','sl up');mark('.quick ul','stag');mark('.ihead','sl up');mark('#itrack','stag side');mark('.cform','sl right');mark('.facts ul','stag');
   document.documentElement.classList.add('rv-on');
   const settle=el=>setTimeout(()=>el.classList.remove('sl','stag','side','up','left','right','zoom','in'),1700);
   const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);settle(e.target)}}),{rootMargin:'0px 0px -10% 0px',threshold:0.06});
