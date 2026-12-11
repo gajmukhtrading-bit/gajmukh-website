@@ -78,6 +78,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 <symbol id="gm" viewBox="18 20 92 94"><g fill="currentColor"><polygon points="72,26 46,28 70,58" opacity=".55"/><polygon points="46,28 32,44 70,58" opacity=".8"/><polygon points="32,44 33,63 70,58" opacity=".95"/><polygon points="33,63 51,66 70,58" opacity=".7"/><polygon points="51,66 63,72 70,58"/><polygon points="33,63 26,84 46,79" opacity=".88"/><polygon points="33,63 46,79 51,66" opacity=".62"/><polygon points="26,84 24,101 41,99" opacity=".92"/><polygon points="26,84 41,99 46,79" opacity=".72"/><polygon points="24,101 34,110 41,99" opacity=".55"/><polygon points="73,30 100,40 71,64" opacity=".92"/><polygon points="100,40 102,72 71,64" opacity=".78"/><polygon points="102,72 84,86 71,64"/><polygon points="34,110 41,99 45,106" opacity=".85"/></g><polygon points="53,67 37,91 49,71" fill="#FFF8EA"/><polygon points="44,44 49,46 44,48" fill="#FFF8EA"/></symbol>
 <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
 <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.5V16H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 10.5h.01M12 10.5h.01M16 10.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8.2h1.6l.8 2-1 .8a5.6 5.6 0 0 0 2.6 2.6l.8-1 2 .8V15a1 1 0 0 1-1 1A7 7 0 0 1 8 9.2a1 1 0 0 1 1-1z" fill="currentColor"/></symbol>
 <symbol id="i-call" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-11.5a7 7 0 0 1 14 0C19 14.5 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
@@ -215,7 +216,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 <li><a href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><b>CALL</b><span lang="hi">कॉल करें</span></a></li>
 <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Ramdhan%20Market%2C%20Khazanchi%20Road%2C%20Patna%20800004" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg><b>DIRECTIONS</b><span lang="hi">रास्ता</span></a></li>
 <li><button type="button" data-ask><svg aria-hidden="true"><use href="#i-chat"/></svg><b>ASK</b><span lang="hi">पूछें</span></button></li>
-<li><a href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg><b>CONTACT</b><span lang="hi">संपर्क</span></a></li>
+<li><a href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20about%20paper." target="_blank" rel="noopener" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg><b>WHATSAPP</b><span lang="hi">व्हाट्सऐप</span></a></li>
 </ul></nav>
 <style>
 .potm{background:linear-gradient(120deg,#F8F3E7,#F3ECDD);border-bottom:1px solid var(--rule)}
@@ -420,7 +421,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <svg aria-hidden="true"><use href="#gm"/></svg>
       <h3 id="seT"></h3>
       <p id="seP"></p>
-      <div class="row" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="आज का स्टॉक पूछें">Call for today's stock</span></a><button class="btn ghost" type="button" data-ask="stock" data-hi="गजमुख से पूछें">Ask Gajmukh</button></div>
+      <div class="row" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="btn" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="आज का स्टॉक पूछें">Call for today's stock</span></a><a class="btn wa" href="https://wa.me/917632998158?text=Namaste%2C%20please%20share%20today%27s%20stock." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-hi="व्हाट्सऐप पर स्टॉक पूछें">Ask on WhatsApp</span></a><button class="btn ghost" type="button" data-ask="stock" data-hi="गजमुख से पूछें">Ask Gajmukh</button></div>
     </div>
     <p class="supd" id="supd" hidden></p>
   </div>
@@ -702,6 +703,8 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
 .check input{width:20px;height:20px;margin-top:3px;accent-color:var(--neel);flex:none}
 .thanks{display:grid;justify-items:center;text-align:center;gap:10px;padding:30px 10px}
 .thanks svg{width:64px;height:64px;color:var(--neel-ink)}
+.rjd{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;color:var(--muted);font-size:16px}
+.rjd .btn{min-height:42px;padding:0 16px;font-size:15px}
 @media (max-width:900px){.voices{grid-template-columns:1fr}}
 @media (max-width:480px){.fb .two{grid-template-columns:1fr}.stars button{width:46px;height:46px}}
 </style>
@@ -712,6 +715,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <h2 data-hi="आपकी बात हमारे लिए बही-खाते से भी ज़रूरी है।">Your word matters more to us than any ledger.</h2>
       <p class="lede" style="margin-top:14px" data-hi="हर राय सीधे प्रोपराइटर तक पहुँचती है। अच्छी बात हो या शिकायत, हम हर एक को पढ़ते हैं।">Every rating goes straight to the proprietor. Praise or a complaint, each one is read.</p>
       <div class="rwall" id="rwall"></div>
+      <p class="rjd"><span data-hi="पहले से हमारे ग्राहक हैं? JustDial पर भी अपनी राय दें, इससे दूसरे ख़रीदारों को मदद मिलती है।">Already a customer? Rate us on JustDial too. It helps other buyers find us.</span> <a class="btn ghost" href="https://www.justdial.com/Patna/Gajmukh-Trading-Near-Sai-Mandir-Nayatola/0612P612STD200005_BZDET" target="_blank" rel="noopener" data-hi="JustDial पर रेट करें">Rate us on JustDial</a></p>
     </div>
     <form class="fb" id="fbForm" novalidate>
       <div id="fbBody" style="display:grid;gap:18px">
@@ -756,7 +760,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <span class="hi-line" lang="hi">हमारे स्टोर</span>
       <h2 data-hi="पटना में मुख्य कार्यालय, गोरखपुर में शाखा, राँची तक सप्लाई।">Head office in Patna, a branch in Gorakhpur, supply to Ranchi.</h2>
     </div>
-    <div class="stores" id="storeList"></div>
+    <div class="stores" id="storeList"><article class="store"><div class="map" data-q="Ramdhan Market, Khazanchi Road, Patna 800004, Bihar"><svg aria-hidden="true"><use href="#i-pin"></use></svg></div><div class="in"><span class="tag">Head office and store · Bihar</span><h3>Patna</h3><p>Ramdhan Market, Khazanchi Road, Patna 800 004, Bihar</p><p><a class="tel" href="tel:+917632998158">+91 76329 98158</a> · <a class="tel" href="tel:+917632998255">+91 76329 98255</a></p><div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ramdhan%20Market%2C%20Khazanchi%20Road%2C%20Patna%20800004%2C%20Bihar" target="_blank" rel="noopener">Open in Google Maps</a><button type="button" class="btn ghost" data-copy="Ramdhan Market, Khazanchi Road, Patna 800004, Bihar">Copy address</button><a class="btn ghost" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"></use></svg>Call</a><a class="btn wa" href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20for%20Gajmukh%20Trading%2C%20Patna." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg>WhatsApp</a></div></div></article><article class="store"><div class="map" data-q="Betiahata South, Awas Vikas Colony, Near Amrawati Hospital, Gorakhpur 273005, Uttar Pradesh"><svg aria-hidden="true"><use href="#i-pin"></use></svg></div><div class="in"><span class="tag">Branch · Uttar Pradesh</span><h3>Gorakhpur</h3><p>House No. 51, Betiahata South, Awas Vikas Colony, Near Amrawati Hospital, Gorakhpur 273 005, Uttar Pradesh</p><p><a class="tel" href="tel:+917632998275">+91 76329 98275</a></p><div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Betiahata%20South%2C%20Awas%20Vikas%20Colony%2C%20Near%20Amrawati%20Hospital%2C%20Gorakhpur%20273005%2C%20Uttar%20Pradesh" target="_blank" rel="noopener">Open in Google Maps</a><button type="button" class="btn ghost" data-copy="Betiahata South, Awas Vikas Colony, Near Amrawati Hospital, Gorakhpur 273005, Uttar Pradesh">Copy address</button><a class="btn ghost" href="tel:+917632998275"><svg aria-hidden="true"><use href="#i-call"></use></svg>Call</a><a class="btn wa" href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20for%20Gajmukh%20Trading%2C%20Gorakhpur." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg>WhatsApp</a></div></div></article><article class="store"><div class="map" data-q=""><svg aria-hidden="true"><use href="#i-pin"></use></svg></div><div class="in"><span class="tag">Supply · Jharkhand</span><h3>Ranchi</h3><p>Regular supply to customers across Ranchi and Jharkhand, served from our Patna office.</p><p><a class="tel" href="tel:+917632998158">+91 76329 98158</a> · <a class="tel" href="tel:+917632998255">+91 76329 98255</a></p><div class="acts"><a class="btn ghost" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"></use></svg>Call</a><a class="btn wa" href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20for%20Gajmukh%20Trading%2C%20Ranchi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"></use></svg>WhatsApp</a></div></div></article></div>
   </div>
 </section>
 
@@ -780,7 +784,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
       <h2 data-hi="ग्राहक अक्सर जो पूछते हैं।">What customers often ask.</h2>
     </div>
     <div class="field faqtool"><label for="fq" data-hi="सवाल खोजें">Search the questions</label><input id="fq" type="search" autocomplete="off" placeholder="GSM, ream, credit, gloss…" data-hi-ph="GSM, रीम, उधार, ग्लॉस…"></div>
-    <div class="faq" id="faqList"></div>
+    <div class="faq" id="faqList"><details><summary>What does GSM mean?</summary><p>GSM is grams per square metre, the weight of one square metre of a single sheet. A higher GSM means thicker, stiffer paper: 70 GSM is notebook paper, 300 GSM is card.</p></details><details><summary>How many sheets are in a ream?</summary><p>A ream is 500 sheets. Copier paper comes in 500-sheet reams packed five to a box, and larger sheets are packed in reams or sold by weight.</p></details><details><summary>What is the difference between maplitho and copier paper?</summary><p>Maplitho is uncoated printing paper sold in large sheets for offset presses. Copier paper is cut to A4 or FS and finished to run smoothly through office printers and photocopiers.</p></details><details><summary>Should I choose gloss or matt art paper?</summary><p>Gloss makes colours and photos look vivid and shiny. Matt has no glare, so text is easier to read and the finish feels more premium. Both print sharply.</p></details><details><summary>What is duplex board, and grey back or white back?</summary><p>Duplex board has a coated white top for printing. Grey back is economical and suits most cartons. White back is used when the inside of the box will be seen.</p></details><details><summary>How do I work out the weight of a ream?</summary><p>Multiply length by width in inches, multiply by the GSM, then divide by 3100. A ream of 23×36″ at 70 GSM weighs about 18.7 kg. The weight calculator on this page does it for you.</p></details><details><summary>Do you offer credit?</summary><p>No. Every order is paid in full at the time of purchase, by UPI, bank transfer or cash. Working without credit keeps accounts simple and rates fair for everyone.</p></details><details><summary>Why are rates not shown on the website?</summary><p>Paper rates move with mill prices, so we quote fresh for every order. Send an enquiry or call us and we reply with the day's rate.</p></details><details><summary>Is the paper original mill stock?</summary><p>Yes. As authorised distributors of J. K. Paper Ltd. and The Sirpur Paper Mills Ltd., we supply original mill packing with a proper invoice on every order.</p></details></div>
     <p class="faqnone" id="faqNone" hidden></p>
   </div>
 </section>
@@ -816,7 +820,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
     <div class="chub">
       <div>
         <div class="person"><span data-hi="प्रोपराइटर">Proprietor</span><b data-hi="गणेश कुमार खेमका">Ganesh Kumar Khemka</b><span data-hi="रामधन मार्केट, खज़ांची रोड, पटना 800 004, बिहार">Ramdhan Market, Khazanchi Road, Patna 800 004, Bihar</span></div>
-        <ul class="nums" id="nums"></ul>
+        <ul class="nums" id="nums"><li><span>WhatsApp, Patna office</span><span><a href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20about%20paper." target="_blank" rel="noopener">+91 76329 98158</a></span></li><li><span>G. K. Khemka, proprietor</span><span><a href="tel:+917632998251">+91 76329 98251</a><button type="button" class="cp" data-copy="+91 76329 98251">Copy</button></span></li><li><span>G. K. Khemka, proprietor</span><span><a href="tel:+919431015226">+91 94310 15226</a><button type="button" class="cp" data-copy="+91 94310 15226">Copy</button></span></li><li><span>Patna office</span><span><a href="tel:+917632998158">+91 76329 98158</a><button type="button" class="cp" data-copy="+91 76329 98158">Copy</button></span></li><li><span>Patna office</span><span><a href="tel:+917632998255">+91 76329 98255</a><button type="button" class="cp" data-copy="+91 76329 98255">Copy</button></span></li><li><span>Gorakhpur store</span><span><a href="tel:+917632998275">+91 76329 98275</a><button type="button" class="cp" data-copy="+91 76329 98275">Copy</button></span></li><li><span>Patna landline</span><span><a href="tel:+916122302544">0612 230 2544</a><button type="button" class="cp" data-copy="0612 230 2544">Copy</button></span></li><li><span>Patna landline</span><span><a href="tel:+916122302545">0612 230 2545</a><button type="button" class="cp" data-copy="0612 230 2545">Copy</button></span></li><li><span>Email</span><span><a href="mailto:Gajmukhtrading@gmail.com">Gajmukhtrading@gmail.com</a><button type="button" class="cp" data-copy="Gajmukhtrading@gmail.com">Copy</button></span></li></ul>
       </div>
       <div class="cform">
         <div class="tabs" role="tablist" aria-label="Write to us">
@@ -856,12 +860,27 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;ali
 footer .brand{color:#fff}footer .brand small{color:#D9C2B8}
 footer .om{font:400 20px var(--disp);color:#E0C07E}
 @media (min-width:761px){footer{padding-bottom:36px}}
+footer .brand b{color:#F1DFB4}
+footer .fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16)}
+footer h4{font:600 14px/1.2 "Cinzel",var(--disp);letter-spacing:.08em;color:#E0C07E;margin:0 0 8px;text-transform:uppercase}
+footer .fcols p{color:#E9DCD3;font-size:15px;margin:0 0 6px}
+footer .fcols a.tel{color:#fff;border-bottom-color:rgba(255,255,255,.35)}
+footer .fbase{display:block;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12)}
+footer .fbase p{color:#CDB7AC;font-size:13.5px;max-width:90ch;margin:0}
+@media (max-width:760px){footer .fcols{grid-template-columns:1fr;gap:18px}footer{padding-bottom:96px}}
 </style>
 <footer>
   <div class="w">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#gm"/></svg><span><b data-hi="गजमुख ट्रेडिंग">Gajmukh Trading</b><small data-hi="J. K. Paper Ltd. और The Sirpur Paper Mills Ltd. के अधिकृत वितरक">Authorised distributor of J. K. Paper Ltd. and The Sirpur Paper Mills Ltd.</small></span></a>
     <span class="om" lang="hi">॥ शुभ लाभ ॥</span>
-    <span><a class="tel" href="mailto:Gajmukhtrading@gmail.com" style="border:0;color:#fff">Gajmukhtrading@gmail.com</a></span>
+  </div>
+  <div class="w fcols">
+    <div><h4 data-hi="पटना (मुख्य कार्यालय)">Patna (head office)</h4><p data-hi="रामधन मार्केट, खज़ांची रोड, पटना 800 004, बिहार">Ramdhan Market, Khazanchi Road, Patna 800 004, Bihar</p><p><a class="tel" href="tel:+917632998158">+91 76329 98158</a> · <a class="tel" href="tel:+917632998255">+91 76329 98255</a></p></div>
+    <div><h4 data-hi="गोरखपुर (शाखा)">Gorakhpur (branch)</h4><p data-hi="मकान नं. 51, बेतियाहाता दक्षिण, आवास विकास कॉलोनी, गोरखपुर 273 005, उत्तर प्रदेश">House No. 51, Betiahata South, Awas Vikas Colony, Gorakhpur 273 005, Uttar Pradesh</p><p><a class="tel" href="tel:+917632998275">+91 76329 98275</a></p></div>
+    <div><h4 data-hi="समय और संपर्क">Hours and contact</h4><p data-hi="सोमवार–शनिवार, सुबह 10 से शाम 7 बजे · रविवार बंद">Monday–Saturday, 10 am to 7 pm · Sunday closed</p><p><a class="tel" href="mailto:Gajmukhtrading@gmail.com">Gajmukhtrading@gmail.com</a></p><p><a class="tel" href="https://wa.me/917632998158" target="_blank" rel="noopener" data-wa data-hi="व्हाट्सऐप पर संदेश भेजें">Message us on WhatsApp</a> · <a class="tel" href="https://www.justdial.com/Patna/Gajmukh-Trading-Near-Sai-Mandir-Nayatola/0612P612STD200005_BZDET" target="_blank" rel="noopener">JustDial</a></p></div>
+  </div>
+  <div class="w fbase">
+    <p data-hi="© 2026 गजमुख ट्रेडिंग, पटना। इस वेबसाइट के फ़ॉर्म आपका अपना व्हाट्सऐप या ईमेल ऐप खोलते हैं; आपकी जानकारी इस वेबसाइट पर सेव नहीं होती और केवल आपकी पूछताछ का जवाब देने के लिए इस्तेमाल होती है।">© 2026 Gajmukh Trading, Patna. Forms on this website open your own WhatsApp or email app; your details are not stored on this website and are used only to answer your enquiry.</p>
   </div>
 </footer>
 <style>
@@ -869,8 +888,13 @@ footer .om{font:400 20px var(--disp);color:#E0C07E}
 .askfab i{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F1D99B,#C9A45C 55%,#8A6526);display:grid;place-items:center;color:var(--neel-d)}
 .askfab i svg{width:28px;height:28px}
 .mbar{display:none}
-@media (max-width:760px){.askfab{display:none}
-.mbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--neel-d);border-top:1px solid rgba(255,255,255,.15);padding-bottom:env(safe-area-inset-bottom)}
+.wafab{position:fixed;z-index:50;right:max(18px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 70px);display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px 0 12px;border-radius:999px;background:#0F7A43;color:#fff;text-decoration:none;font-weight:700;font-size:15px;box-shadow:0 0 0 4px rgba(15,122,67,.16),0 12px 26px -10px rgba(10,60,30,.6)}
+.wafab svg{width:26px;height:26px}
+.wafab:hover{background:#0B6436}
+.btn.wa{background:#0F7A43;border-color:#0F7A43;color:#fff}.btn.wa:hover{background:#0B6436}
+.mbar a.wa svg{color:#7FE0A6}
+@media (max-width:760px){.askfab,.wafab{display:none}
+.mbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--neel-d);border-top:1px solid rgba(255,255,255,.15);padding-bottom:env(safe-area-inset-bottom)}
 .mbar a,.mbar button{display:grid;justify-items:center;gap:2px;padding:8px 4px;min-height:60px;color:#fff;text-decoration:none;border:0;background:none;font-size:13px;font-weight:600;cursor:pointer;position:relative}
 .mbar svg{width:22px;height:22px}
 .mbar button.mid{background:var(--neel)}
@@ -953,9 +977,11 @@ footer .om{font:400 20px var(--disp);color:#E0C07E}
 .askin svg{width:20px;height:20px}
 @media (max-width:600px){.ask{inset:0;width:100%;height:100%;border-radius:0;right:0;bottom:0}}
 </style>
+<a class="wafab" href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20about%20paper." target="_blank" rel="noopener" data-wa aria-label="Message us on WhatsApp" data-hi-al="व्हाट्सऐप पर संदेश भेजें"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-hi="व्हाट्सऐप">WhatsApp</span></a>
 <button class="askfab" type="button" data-ask><i><svg aria-hidden="true"><use href="#gm"/></svg></i><span data-hi="गजमुख से पूछें">Ask Gajmukh</span></button>
 <nav class="mbar" aria-label="Quick actions">
   <a href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="कॉल">Call</span></a>
+  <a href="https://wa.me/917632998158?text=Namaste%2C%20I%20have%20an%20enquiry%20about%20paper." target="_blank" rel="noopener" data-wa class="wa"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-hi="व्हाट्सऐप">WhatsApp</span></a>
   <button type="button" class="mid" data-ask><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-hi="पूछें">Ask</span></button>
   <a href="#stores"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-hi="स्टोर">Stores</span></a><button type="button" id="bagOpen2" hidden><b id="bagCount2"></b></button>
 </nav>
@@ -984,8 +1010,8 @@ footer .om{font:400 20px var(--disp);color:#E0C07E}
     <button class="xbtn x" type="button" data-close-sheet aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
     <h3 id="ssT"></h3>
     <pre id="ssText"></pre>
-    <div class="acts"><a class="btn act" id="ssMail" href="#"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-hi="ईमेल ऐप में खोलें">Open in email app</span></a><button class="btn ghost" type="button" id="ssCopy" data-hi="टेक्स्ट कॉपी करें">Copy text</button><a class="btn ghost" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="कॉल पर बताएँ">Read it on a call</span></a></div>
-    <p data-hi="ईमेल ऐप न खुले तो टेक्स्ट कॉपी करके Gajmukhtrading@gmail.com पर भेजें। भेजें दबाने तक कुछ नहीं जाता।">If your email app doesn't open, copy the text and send it to Gajmukhtrading@gmail.com. Nothing is sent until you press send.</p>
+    <div class="acts"><a class="btn wa" id="ssWa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-hi="व्हाट्सऐप पर भेजें">Send on WhatsApp</span></a><a class="btn act" id="ssMail" href="#"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-hi="ईमेल ऐप में खोलें">Open in email app</span></a><button class="btn ghost" type="button" id="ssCopy" data-hi="टेक्स्ट कॉपी करें">Copy text</button><a class="btn ghost" href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg><span data-hi="कॉल पर बताएँ">Read it on a call</span></a></div>
+    <p data-hi="व्हाट्सऐप या ईमेल, जो आसान हो उससे भेजें। भेजें दबाने तक कुछ नहीं जाता।">Send it on WhatsApp or by email, whichever is easier. Nothing is sent until you press send.</p>
   </div>
 </div>
 
@@ -1207,6 +1233,8 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
 const nf=(n,d)=>new Intl.NumberFormat('en-IN',{maximumFractionDigits:d==null?1:d}).format(n);
 const EMAIL='Gajmukhtrading@gmail.com',OFFICE='+917632998158',OFFICE_S='+91 76329 98158';
+/* WhatsApp number: change WA here to switch every WhatsApp button on the site */
+const WA='917632998158',WAL=t=>'https://wa.me/'+WA+(t?'?text='+encodeURIComponent(t):'');
 const hooks=[];const onLang=f=>{hooks.push(f);f()};
 const fmtKg=kg=>kg>=1000?nf(kg/1000,2)+' '+T(['tonnes','टन']):nf(kg,kg<100?1:0)+' '+T(['kg','किलो']);
 
@@ -1338,6 +1366,7 @@ function applyLang(){
   $$('[data-hi-ph]').forEach(el=>{if(el.dataset.enPh===undefined)el.dataset.enPh=el.placeholder;el.placeholder=lang==='hi'?el.dataset.hiPh:el.dataset.enPh});
   $$('[data-hi-al]').forEach(el=>{if(el.dataset.enAl===undefined)el.dataset.enAl=el.getAttribute('aria-label')||'';el.setAttribute('aria-label',lang==='hi'?el.dataset.hiAl:el.dataset.enAl)});
   $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false'));
+  $$('[data-wa]').forEach(a=>{a.href=WAL(lang==='hi'?'नमस्ते, मुझे पेपर के बारे में जानकारी चाहिए।':'Namaste, I have an enquiry about paper.')});
   hooks.forEach(f=>{try{f()}catch(e){console.error(e)}});
 }
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;store.set('gj-lang',lang);applyLang()}));
@@ -1353,7 +1382,7 @@ function copyText(t,btn){
 let sheetFocus=null;
 function openSheet(title,subject,body){
   $('#ssT').textContent=title;$('#ssText').textContent=body;
-  const m=$('#ssMail');m.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);if(inFrame)m.target='_blank';
+  $('#ssWa').href=WAL(body);const m=$('#ssMail');m.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);if(inFrame)m.target='_blank';
   sheetFocus=document.activeElement;$('#sendSheet').hidden=false;m.focus();
 }
 function closeSheet(){$('#sendSheet').hidden=true;if(sheetFocus&&sheetFocus.focus)sheetFocus.focus()}
@@ -1585,9 +1614,9 @@ $('#fbAgain').addEventListener('click',()=>{fbS=0;fbG.clear();['#fbMsg','#fbName
 onLang(renderFb);
 
 /* ---------- stores, numbers ---------- */
-onLang(()=>{$('#storeList').innerHTML=STORES.map(s=>`<article class="store"><div class="map" data-q="${esc(s.q)}"><svg aria-hidden="true"><use href="#i-pin"/></svg></div><div class="in"><span class="tag">${esc(T(s.tag))}</span><h3>${esc(T(s.n))}</h3><p>${esc(T(s.a))}</p><p>${s.tels.map(t=>{const c=CONTACTS.find(x=>x.tel===t);return`<a class="tel" href="tel:${t}">${esc(c?c.show:t)}</a>`}).join(' · ')}</p><div class="acts">${s.q?`<a class="btn" href="${esc(MAPQ(s.q))}" target="_blank" rel="noopener">${T(['Open in Google Maps','Google Maps में खोलें'])}</a><button type="button" class="btn ghost" data-copy="${esc(s.q)}">${T(['Copy address','पता कॉपी करें'])}</button>`:''}<a class="btn ghost" href="tel:${s.tels[0]}"><svg aria-hidden="true"><use href="#i-call"/></svg>${T(['Call','कॉल करें'])}</a></div></div></article>`).join('');
+onLang(()=>{$('#storeList').innerHTML=STORES.map(s=>`<article class="store"><div class="map" data-q="${esc(s.q)}"><svg aria-hidden="true"><use href="#i-pin"/></svg></div><div class="in"><span class="tag">${esc(T(s.tag))}</span><h3>${esc(T(s.n))}</h3><p>${esc(T(s.a))}</p><p>${s.tels.map(t=>{const c=CONTACTS.find(x=>x.tel===t);return`<a class="tel" href="tel:${t}">${esc(c?c.show:t)}</a>`}).join(' · ')}</p><div class="acts">${s.q?`<a class="btn" href="${esc(MAPQ(s.q))}" target="_blank" rel="noopener">${T(['Open in Google Maps','Google Maps में खोलें'])}</a><button type="button" class="btn ghost" data-copy="${esc(s.q)}">${T(['Copy address','पता कॉपी करें'])}</button>`:''}<a class="btn ghost" href="tel:${s.tels[0]}"><svg aria-hidden="true"><use href="#i-call"/></svg>${T(['Call','कॉल करें'])}</a><a class="btn wa" href="${esc(WAL('Namaste, I have an enquiry for Gajmukh Trading, '+s.n[0]+'.'))}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></div></div></article>`).join('');
   if(!inFrame&&'IntersectionObserver' in window){const mio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const m=e.target;mio.unobserve(m);if(!m.dataset.q)return;const f=document.createElement('iframe');f.title=T(['Map','नक्शा']);f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://maps.google.com/maps?q='+encodeURIComponent(m.dataset.q)+'&z=16&output=embed';m.appendChild(f)}),{rootMargin:'300px'});$$('.map').forEach(m=>mio.observe(m))}
-  $('#nums').innerHTML=CONTACTS.map(c=>`<li><span>${esc(T(c.who))}</span><span><a href="tel:${c.tel}">${esc(c.show)}</a><button type="button" class="cp" data-copy="${esc(c.show)}">${T(['Copy','कॉपी'])}</button></span></li>`).join('')+`<li><span>${T(['Email','ईमेल'])}</span><span><a href="mailto:${EMAIL}"${inFrame?' target="_blank"':''}>${EMAIL}</a><button type="button" class="cp" data-copy="${EMAIL}">${T(['Copy','कॉपी'])}</button></span></li>`});
+  $('#nums').innerHTML=`<li><span>${T(['WhatsApp, Patna office','व्हाट्सऐप, पटना कार्यालय'])}</span><span><a href="${WAL('Namaste, I have an enquiry about paper.')}" target="_blank" rel="noopener">${OFFICE_S}</a></span></li>`+CONTACTS.map(c=>`<li><span>${esc(T(c.who))}</span><span><a href="tel:${c.tel}">${esc(c.show)}</a><button type="button" class="cp" data-copy="${esc(c.show)}">${T(['Copy','कॉपी'])}</button></span></li>`).join('')+`<li><span>${T(['Email','ईमेल'])}</span><span><a href="mailto:${EMAIL}"${inFrame?' target="_blank"':''}>${EMAIL}</a><button type="button" class="cp" data-copy="${EMAIL}">${T(['Copy','कॉपी'])}</button></span></li>`});
 document.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c)copyText(c.dataset.copy,c)});
 
 /* ---------- FAQ ---------- */
