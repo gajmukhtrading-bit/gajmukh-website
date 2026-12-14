@@ -1867,6 +1867,87 @@ applyLang();
 }
 
 </script>
+<!-- hover polish: start -->
+<style>
+@media (hover:hover) and (pointer:fine){
+/* paper fan in the hero: the sheet slides out, glows gold and catches a shine */
+.strip{transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .3s,box-shadow .35s;overflow:hidden}
+.strip::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 65%);transform:translateX(-130%);pointer-events:none}
+.strip:hover{--x:calc(var(--L)*0.11);z-index:6;filter:brightness(1.07) saturate(1.06);box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 22px 34px -14px rgba(20,4,10,.75),0 0 0 2px rgba(224,192,126,.85)}
+.strip:hover::after{transform:translateX(130%);transition:transform .85s ease}
+.fan:hover .strip:not(:hover):not(.on){filter:brightness(.88) saturate(.9)}
+/* soft gold light that follows the cursor over the top section */
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--hx,70%) var(--hy,40%),rgba(241,217,155,.17),transparent 70%);opacity:0;transition:opacity .5s;pointer-events:none}
+.hero:hover::after{opacity:1}
+.hero .w{z-index:1}
+/* paper picker swatches: a little stack of sheets fans out */
+.gbtn.gbtn.gbtn{transition:border-color .2s,transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.gbtn.gbtn.gbtn:hover{transform:translateY(-3px);box-shadow:0 14px 24px -16px rgba(66,16,29,.6)}
+.gbtn i{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.gbtn:hover i{transform:rotate(-7deg) scale(1.06);box-shadow:4px 4px 0 -1px #fff,4px 4px 0 0 rgba(91,20,39,.18),8px 8px 0 -1px #fff,8px 8px 0 0 rgba(91,20,39,.14),0 6px 10px -4px rgba(0,0,0,.3)}
+/* idea cards and honours: tilt towards the cursor with a warm spotlight */
+.idea,.aw .mat,.store{position:relative}
+.idea.idea.idea{transform:perspective(900px) translateY(var(--ty,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,background .3s,box-shadow .3s,opacity .7s ease}
+.idea.idea.idea:hover{--ty:-8px;transform:perspective(900px) translateY(var(--ty)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));box-shadow:0 26px 40px -24px rgba(0,0,0,.7),0 0 0 1px rgba(224,192,126,.55)}
+.idea::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(255,226,160,.22),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.idea:hover::after{opacity:1}
+.idea .art svg{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.idea:hover .art svg{transform:scale(1.07)}
+.aw .mat{transition:transform .25s ease-out,box-shadow .35s}
+.aw:hover .mat{transform:perspective(900px) translateY(-8px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));box-shadow:0 0 0 8px #6E1D31,0 0 0 10px #E0C07E,0 36px 52px -22px rgba(0,0,0,.85)}
+.aw .mat::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 48%,transparent 62%);transform:translateX(-130%);pointer-events:none}
+.aw:hover .mat::after{transform:translateX(130%);transition:transform 1s ease}
+.aw img{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.aw:hover img{transform:scale(1.045)}
+.aw b,.aw .yr{transition:color .3s}
+.aw:hover b{color:#F1DFB4}
+/* store cards: lift, gold edge, the map pin hops */
+.store.store.store{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .3s}
+.store.store.store:hover{transform:translateY(-6px);box-shadow:0 24px 42px -26px rgba(66,16,29,.6);border-color:rgba(201,164,92,.75)}
+.store::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(201,164,92,.13),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.store:hover::after{opacity:1}
+.map>svg{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.store:hover .map>svg{transform:translateY(-9px) scale(1.12)}
+/* moving paper bands: each sheet straightens and lifts */
+.sb .sc i{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.sb .sc:hover i{transform:rotate(0) translateY(-3px) scale(1.15)}
+/* cards across the page */
+.vals>div,.stopcard,.faq details,.namecard,.thennow>*{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s}
+.vals>div:hover,.stopcard:hover,.namecard:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(66,16,29,.55)}
+.faq details:hover{border-color:rgba(201,164,92,.8);box-shadow:0 10px 22px -18px rgba(66,16,29,.5)}
+.potm .badge2{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.potm:hover .badge2{transform:rotate(-8deg) scale(1.05)}
+/* buttons: a gentle lift and a gold shine passing over */
+.btn{position:relative;overflow:hidden;transition:background .2s,border-color .2s,color .2s,transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-130%);pointer-events:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:hover::after{transform:translateX(130%);transition:transform .7s ease}
+.btn:active{transform:translateY(0) scale(.98)}
+/* footer, the way out */
+footer .brand svg{transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .4s}
+footer .brand:hover svg{transform:scale(1.08);filter:drop-shadow(0 0 10px rgba(224,192,126,.55))}
+footer .flinks a,footer .fcols a{background:linear-gradient(#E0C07E,#E0C07E) 0 100%/0 1.5px no-repeat;transition:background-size .35s,color .2s}
+footer .flinks a:hover,footer .fcols a:hover{background-size:100% 1.5px;color:#F1DFB4}
+}
+@media (prefers-reduced-motion:reduce){
+.strip::after,.aw .mat::after,.btn::after{display:none}
+.idea.idea.idea,.idea.idea.idea:hover,.aw:hover .mat,.store.store.store:hover,.gbtn.gbtn.gbtn:hover,.btn:hover,.vals>div:hover,.stopcard:hover,.namecard:hover{transform:none}
+}
+</style>
+<script>
+(()=>{const fine=matchMedia('(hover:hover) and (pointer:fine)'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const SEL='.idea,.aw,.store',hero=document.querySelector('.hero');let cur=null,ev=null,raf=0;
+const clear=el=>['--mx','--my','--rx','--ry'].forEach(p=>el.style.removeProperty(p));
+function draw(){raf=0;if(!ev)return;
+if(hero){const r=hero.getBoundingClientRect();if(ev.clientY>=r.top&&ev.clientY<=r.bottom){hero.style.setProperty('--hx',(ev.clientX-r.left)+'px');hero.style.setProperty('--hy',(ev.clientY-r.top)+'px')}}
+if(!cur)return;const r=cur.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
+cur.style.setProperty('--mx',(x*100).toFixed(1)+'%');cur.style.setProperty('--my',(y*100).toFixed(1)+'%');
+if(!calm.matches){const k=cur.classList.contains('store')?0:1;cur.style.setProperty('--ry',((x-.5)*10*k).toFixed(2)+'deg');cur.style.setProperty('--rx',((.5-y)*8*k).toFixed(2)+'deg')}}
+document.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const el=e.target.closest?e.target.closest(SEL):null;if(el!==cur){if(cur)clear(cur);cur=el}ev=e;if(!raf)raf=requestAnimationFrame(draw)},{passive:true});
+document.addEventListener('pointerleave',()=>{if(cur)clear(cur);cur=null},{passive:true});
+})();
+</script>
+<!-- hover polish: end -->
 </body>
 </html>
 

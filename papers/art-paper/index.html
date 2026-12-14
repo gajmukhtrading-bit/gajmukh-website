@@ -173,7 +173,48 @@ footer a{color:#fff}
 .mbar a.wa{background:var(--wa)}
 .mbar svg{width:22px;height:22px}
 footer{padding-bottom:96px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* hover polish */
+@media (hover:hover) and (pointer:fine){
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--hx,70%) var(--hy,40%),rgba(241,217,155,.17),transparent 70%);opacity:0;transition:opacity .5s;pointer-events:none}
+.hero:hover::after{opacity:1}
+.hero .w{z-index:1}
+a.card{position:relative;transform:perspective(900px) translateY(var(--ty,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out,box-shadow .3s,border-color .3s}
+a.card:hover{--ty:-6px;transform:perspective(900px) translateY(var(--ty)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));border-color:rgba(201,164,92,.8);box-shadow:0 24px 40px -24px rgba(66,16,29,.55)}
+a.card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(201,164,92,.16),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+a.card:hover::after{opacity:1}
+.swatch{position:relative;overflow:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.swatch::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-130%);pointer-events:none}
+a.card:hover .swatch{transform:rotate(-3deg) translateY(-4px);box-shadow:7px 7px 0 -1px #fff,7px 7px 0 0 var(--rule),14px 14px 0 -1px #fff,14px 14px 0 0 var(--rule),0 10px 18px -10px rgba(0,0,0,.35)}
+a.card:hover .swatch::after{transform:translateX(130%);transition:transform .9s ease}
+a.card .more{transition:letter-spacing .3s,color .3s}
+a.card:hover .more{letter-spacing:.12em;color:var(--neel)}
+.card:not(a){transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s}
+.card:not(a):hover{transform:translateY(-4px);border-color:rgba(201,164,92,.7);box-shadow:0 18px 32px -24px rgba(66,16,29,.55)}
+.gsmchips b{transition:transform .25s,background .25s,color .25s}
+.gsmchips b:hover{transform:translateY(-2px);background:var(--neel);color:#F1D99B}
+.spec tr,.wt tbody tr{transition:background .2s}
+.spec tr:hover td,.spec tr:hover th{background:#FBF3E2}
+.wt tbody tr:hover{background:#F6EBD3}
+.steps li,.vals div,.faq details,.phones a{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s,background .3s}
+.steps li:hover,.vals div:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(66,16,29,.55)}
+.steps li:hover::before{background:linear-gradient(180deg,#E6CB86,#C9A45C);color:var(--neel-d)}
+.faq details:hover{border-color:rgba(201,164,92,.8)}
+.phones a:hover{border-color:var(--gold);background:#fff;transform:translateX(4px)}
+.tl li::before{transition:transform .3s,background .3s}
+.tl li:hover::before{transform:scale(1.35);background:var(--gold)}
+.links a{transition:transform .25s,border-color .25s,background .25s,color .25s}
+.links a:hover{transform:translateY(-2px);background:var(--neel);color:#fff}
+.btn{position:relative;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .2s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.4) 50%,transparent 70%);transform:translateX(-130%);pointer-events:none}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 22px -12px rgba(0,0,0,.45)}
+.btn:hover::after{transform:translateX(130%);transition:transform .7s ease}
+.btn:active{transform:scale(.98)}
+.brand svg,footer .fb svg{transition:transform .5s cubic-bezier(.2,.8,.2,1),filter .4s}
+.brand:hover svg,footer .fb:hover svg{transform:scale(1.08);filter:drop-shadow(0 0 8px rgba(201,164,92,.6))}
+footer .fcols a{text-decoration:none;background:linear-gradient(#E0C07E,#E0C07E) 0 100%/0 1.5px no-repeat;transition:background-size .35s,color .2s}
+footer .fcols a:hover{background-size:100% 1.5px;color:#F1DFB4}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}a.card,a.card:hover,.card:hover,.btn:hover,.steps li:hover,.vals div:hover{transform:none!important}.swatch::after,.btn::after{display:none}}
 @media print{.top,.mbar,.acts,footer{display:none}.hero{background:none;color:#000}}
 </style>
 </head>
@@ -232,5 +273,14 @@ footer{padding-bottom:96px}}
 <p class="fbase">© 2026 Gajmukh Trading, Patna. Rates are given fresh for every order; call or message us for the day's rate.</p>
 </div></footer>
 <nav class="mbar" aria-label="Quick contact"><a href="tel:+917632998158"><svg aria-hidden="true"><use href="#i-call"/></svg>Call</a><a class="wa" href="https://wa.me/917632998158?text=Namaste%2C%20I%20need%20today%27s%20rate%20for%20Art%20Paper.%20GSM%3A%20__%20%20Size%3A%20__%20%20Quantity%3A%20__" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a><a href="/"><svg aria-hidden="true"><use href="#gm"/></svg>Home</a></nav>
+<script>
+(()=>{const fine=matchMedia('(hover:hover) and (pointer:fine)'),calm=matchMedia('(prefers-reduced-motion:reduce)');const hero=document.querySelector('.hero');let cur=null,ev=null,raf=0;
+const clear=el=>['--mx','--my','--rx','--ry'].forEach(p=>el.style.removeProperty(p));
+function draw(){raf=0;if(!ev)return;if(hero){const r=hero.getBoundingClientRect();if(ev.clientY>=r.top&&ev.clientY<=r.bottom){hero.style.setProperty('--hx',(ev.clientX-r.left)+'px');hero.style.setProperty('--hy',(ev.clientY-r.top)+'px')}}
+if(!cur)return;const r=cur.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;cur.style.setProperty('--mx',(x*100).toFixed(1)+'%');cur.style.setProperty('--my',(y*100).toFixed(1)+'%');
+if(!calm.matches){cur.style.setProperty('--ry',((x-.5)*9).toFixed(2)+'deg');cur.style.setProperty('--rx',((.5-y)*7).toFixed(2)+'deg')}}
+document.addEventListener('pointermove',e=>{if(!fine.matches||e.pointerType!=='mouse')return;const el=e.target.closest?e.target.closest('a.card'):null;if(el!==cur){if(cur)clear(cur);cur=el}ev=e;if(!raf)raf=requestAnimationFrame(draw)},{passive:true});
+})();
+</script>
 </body>
 </html>
