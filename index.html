@@ -939,6 +939,7 @@ footer .fbase p{color:#CDB7AC;font-size:13.5px;max-width:90ch;margin:0}
 .sheet{position:fixed;z-index:70;inset:0;display:grid;place-items:center;padding:16px}
 .sheet .box{position:relative;width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;background:var(--paper);border-radius:24px;padding:26px;display:grid;gap:14px;box-shadow:0 30px 70px -20px rgba(0,0,0,.5);animation:pin .3s ease}
 .sheet pre{white-space:pre-wrap;font:15px/1.55 var(--body);background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:14px;max-height:260px;overflow:auto;margin:0}
+.sheet>.scrim{z-index:0}.sheet>.box{z-index:1}
 .sheet .acts{display:flex;flex-wrap:wrap;gap:10px}
 .sheet .x{position:absolute;top:14px;right:14px}
 .sheet p{color:var(--muted);font-size:15px}
@@ -1080,6 +1081,8 @@ footer .fbase p{color:#CDB7AC;font-size:13.5px;max-width:90ch;margin:0}
 .rv-on .sl{opacity:0;transition:opacity .75s ease,transform .85s cubic-bezier(.2,.8,.2,1)}
 .rv-on .sl.up{transform:translateY(46px)}.rv-on .sl.left{transform:translateX(-70px)}.rv-on .sl.right{transform:translateX(70px)}.rv-on .sl.zoom{transform:scale(.92)}
 .rv-on .sl.in{opacity:1;transform:none}
+html{overflow-x:clip}section,footer,.sbx{overflow-x:clip}
+@media (max-width:700px){.rv-on .sl.left{transform:translateX(-28px)}.rv-on .sl.right{transform:translateX(28px)}}
 .rv-on .stag>*{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .rv-on .stag.side>*{transform:translateX(60px)}
 .rv-on .stag.in>*{opacity:1;transform:none}
@@ -1679,8 +1682,9 @@ function answer(raw){
   const q=' '+String(raw).toLowerCase().replace(/[?!.,]/g,' ').replace(/\s+/g,' ').trim()+' ';
   const li=/[ऀ-ॿ]/.test(raw)?1:/ (kya|kaun|kaunsa|kitna|kitne|kaha|kahan|hai|chahiye|batao|bataiye|kaise|milta|milega|dukaan|dukan|bhav|udhar|udhaar) /.test(q)?1:L();
   const A=p=>p[li],P=(...ps)=>ps.map(p=>`<p>${esc(A(p))}</p>`).join(''),has=(...w)=>w.some(x=>q.indexOf(x)>=0);
-  const R=(h,acts)=>({h,acts:acts||[],li});
+  const R=(h,acts)=>{acts=(acts||[]).slice();if(acts.some(x=>x&&x.href&&x.href.indexOf('tel:')===0)&&!acts.some(x=>x&&x.href&&x.href.indexOf('wa.me')>=0))acts.push(waAct);return{h,acts,li}};
   const callAct={l:A(['Call the office','दफ़्तर को कॉल करें']),href:'tel:'+OFFICE};
+  const waAct={l:A(['WhatsApp us','व्हाट्सऐप करें']),href:WAL(li?'नमस्ते, मुझे पेपर के बारे में जानकारी चाहिए।':'Namaste, I have an enquiry about paper.')};
   const basketAct={l:A(['Send an enquiry','पूछताछ भेजें']),f:()=>{showContact('ct-q');goTo('#contact')}};
   const gname=k=>GR[k].n[li];
 
@@ -1708,7 +1712,7 @@ function answer(raw){
   if(has('minimum','min order','small order','kam se kam','कम से कम','थोड़ा','few reams'))return R(P(['No order is too small or too big. Some customers buy a few reams, others buy by the tonne, and every one gets the same fair rate.','कोई ऑर्डर छोटा या बड़ा नहीं। कोई कुछ रीम लेता है, कोई टनों में, और हर किसी को वही उचित भाव मिलता है।']),[{l:A(['Start an order','ऑर्डर शुरू करें']),f:()=>goTo('#counter')}]);
   if(has('address','where','location','shop','store','map','direction','kahan','kaha ','pata','dukan','dukaan','पता','कहाँ','कहां','दुकान','रास्ता','गोरखपुर','gorakhpur','ranchi','राँची','रांची'))return R(P(['Head office and store: Ramdhan Market, Khazanchi Road, Patna 800 004, Bihar.','मुख्य कार्यालय और स्टोर: रामधन मार्केट, खज़ांची रोड, पटना 800 004, बिहार।'],['Gorakhpur branch: House No. 51, Betiahata South, Awas Vikas Colony, near Amrawati Hospital, Gorakhpur 273 005.','गोरखपुर शाखा: मकान नं. 51, बेतियाहाता दक्षिण, आवास विकास कॉलोनी, अमरावती अस्पताल के पास, गोरखपुर 273 005।'],['Ranchi and Jharkhand are supplied from our Patna office.','राँची और झारखंड में सप्लाई हमारे पटना कार्यालय से होती है।']),[{l:A(['Patna on Google Maps','पटना, Google Maps पर']),href:MAPQ(STORES[0].q)},{l:A(['Gorakhpur on Google Maps','गोरखपुर, Google Maps पर']),href:MAPQ(STORES[1].q)}]);
   if(has('email','mail','ईमेल','मेल'))return R(P([`Write to us at ${EMAIL}. For an order, the enquiry form on this page prepares the email for you.`,`हमें ${EMAIL} पर लिखें। ऑर्डर के लिए इस पेज का पूछताछ फ़ॉर्म ईमेल तैयार कर देता है।`]),[{l:EMAIL,href:'mailto:'+EMAIL},basketAct]);
-  if(has('phone','number','call','contact','mobile','whatsapp','नंबर','फ़ोन','फोन','कॉल','संपर्क','मोबाइल'))return R(P(['Here are our numbers:','हमारे नंबर:'])+'<ul>'+CONTACTS.map(c=>`<li>${esc(c.who[li])}: <a class="tel" href="tel:${c.tel}">${esc(c.show)}</a></li>`).join('')+'</ul>',[callAct]);
+  if(has('phone','number','call','contact','mobile','whatsapp','नंबर','फ़ोन','फोन','कॉल','संपर्क','मोबाइल'))return R(P(['Here are our numbers:','हमारे नंबर:'])+'<ul>'+`<li>${li?'व्हाट्सऐप':'WhatsApp'}: <a class="tel" href="${WAL('')}" target="_blank" rel="noopener">${WA_S}</a></li>`+CONTACTS.map(c=>`<li>${esc(c.who[li])}: <a class="tel" href="tel:${c.tel}">${esc(c.show)}</a></li>`).join('')+'</ul>',[callAct]);
   if(has('award','honour','honor','trophy','सम्मान','पुरस्कार','अवॉर्ड'))return R(P(["Nine honours from 2014 to 2019, from J. K. Paper Ltd., APRIL Group, the Bihar Paper Merchants' Association and the Paper Welfare Society U.P., including J. K. Paper Ltd.'s award for the highest growth in outsource in the North Zone (2016–17).",'2014 से 2019 तक नौ सम्मान: J. K. Paper Ltd., APRIL Group, बिहार पेपर मर्चेंट्स एसोसिएशन और पेपर वेलफ़ेयर सोसाइटी उ.प्र. से, जिनमें उत्तर क्षेत्र में आउटसोर्स में सर्वाधिक वृद्धि (2016–17) का J. K. Paper Ltd. पुरस्कार भी है।']),[{l:A(['See the awards','सम्मान देखें']),f:()=>goTo('#awards')}]);
   if(has('owner','founder','proprietor','khemka','malik','who runs','history','story','मालिक','खेमका','संस्थापक','कहानी','इतिहास'))return R(P(['Gajmukh Trading was started from scratch by Ganesh Kumar Khemka, who runs it as proprietor. You can reach him on +91 76329 98251 or +91 94310 15226.','गजमुख ट्रेडिंग की शुरुआत गणेश कुमार खेमका ने शून्य से की, और वे ही प्रोपराइटर हैं। उनसे +91 76329 98251 या +91 94310 15226 पर बात कर सकते हैं।']),[{l:A(['Read our story','हमारी कहानी पढ़ें']),f:()=>goTo('#story')}]);
   if(has('review','feedback','rating','राय','रिव्यू','सुझाव'))return R(P(['We would love to hear from you. The review form goes straight to the proprietor.','आपकी राय का इंतज़ार है। राय फ़ॉर्म सीधे प्रोपराइटर तक पहुँचता है।']),[{l:A(['Write a review','राय लिखें']),f:()=>goTo('#voices')}]);
